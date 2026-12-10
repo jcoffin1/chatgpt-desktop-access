@@ -1,0 +1,1851 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ChatGPT Desktop Access 2026.3.0\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: Nazar\n"
+"Language-Team: \n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+"Generated-By: tools/extract_messages.py\n"
+"X-Generator: Poedit 3.10\n"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6529
+msgid " Complete command available with Copy latest full Codex progress."
+msgstr " Повну команду можна отримати за допомогою дії «Копіювати останнє повне повідомлення про перебіг роботи Codex»."
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:645
+msgid "&Delay before repeating Working sounds (milliseconds):"
+msgstr "Затримка перед повторенням звуків &роботи (мілісекунди):"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:703
+msgid "&Enable this activity category"
+msgstr "Увімкнути цю категорію &активності"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:774
+msgid "&Export add-on settings…"
+msgstr "&Експортувати налаштування доповнення…"
+
+#: globalPlugins/codexStatusAnnouncer/attachmentMenuDialog.py:27
+msgid "&Filter options:"
+msgstr "&Фільтрувати параметри:"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:776
+msgid "&Import add-on settings…"
+msgstr "Імпортувати налаштування доповнення (&I)…"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:766
+msgid "&Open usage and credits"
+msgstr "Відкрити відомості про використання й кредити (&O)"
+
+#: globalPlugins/codexStatusAnnouncer/attachmentMenuDialog.py:24
+msgid "&Options:"
+msgstr "&Параметри:"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:545
+msgid "&Redact likely secrets and personal path names in Full mode"
+msgstr "Приховувати &ймовірні секретні дані й особисті шляхи в повному режимі"
+
+#: globalPlugins/codexStatusAnnouncer/chatHistoryDialog.py:40
+msgid "&Refresh chat lists"
+msgstr "&Оновити списки чатів"
+
+#: globalPlugins/codexStatusAnnouncer/messageListDialog.py:32
+msgid "&Refresh messages"
+msgstr "&Оновити повідомлення"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:618
+msgid "&Reset speech profile settings"
+msgstr "&Скинути налаштування профілю мовлення"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:726
+msgid "&Restore built-in announcement"
+msgstr "&Відновити вбудоване оголошення"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:568
+msgid "Active speech &detail:"
+msgstr "Поточна &деталізація мовлення:"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:699
+msgid "Activity &category:"
+msgstr "&Категорія активності:"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:127
+#: globalPlugins/codexStatusAnnouncer/__init__.py:4868
+msgid "Activity monitoring active"
+msgstr "Відстеження активності увімкнено"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:128
+msgid "Activity monitoring inactive"
+msgstr "Відстеження активності вимкнено"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:661
+msgid "Activity Output"
+msgstr "Вивід інформації про активність"
+
+#: globalPlugins/codexStatusAnnouncer/attachmentMenuDialog.py:17
+msgid "Add files and more"
+msgstr "Додати файли та інше"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:745
+msgid "Advanced"
+msgstr "Розширені"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:696
+msgid "all enabled channels"
+msgstr "усі увімкнені канали"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:706
+msgid "All enabled channels"
+msgstr "Усі увімкнені канали"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:615
+msgid "Allow &urgent permission and failure announcements to interrupt current speech"
+msgstr "Дозволити терміновим оголошенням про запити дозволів і помилки переривати поточне мовлення (&U)"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:2185
+msgid "Analyzing"
+msgstr "Аналіз"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:674
+msgid "Announce a recurring background progress &pulse"
+msgstr "Оголошувати перебіг фоново&ї роботи через регулярні проміжки часу"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:556
+msgid "Announce the \"/\" and \"@\" suggestion &menus in the message field"
+msgstr "&Оголошувати меню пропозицій «/» та «@» у полі повідомлення"
+
+#: appModules/chatgpt.py:675
+msgid "Announce the current chat title"
+msgstr "Оголосити назву поточного чату"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:741
+msgid "Announce when embedded browser pages start and finish &loading"
+msgstr "Оголо&шувати початок і завершення завантаження сторінок у вбудованому браузері"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:723
+msgid "Announcement &text (blank uses built-in):"
+msgstr "&Текст оголошення (порожнє поле — вбудований текст):"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:2185
+msgid "Applying changes"
+msgstr "Застосування змін"
+
+#: globalPlugins/codexStatusAnnouncer/chatHistoryDialog.py:161
+msgid "Archive chat"
+msgstr "Архівувати чат"
+
+#: appModules/chatgpt.py:687
+msgid "Archive the focused sidebar chat and move to the next chat"
+msgstr "Архівувати чат у фокусі на бічній панелі й перейти до наступного чату"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6924
+msgid "Archived chats cached: {count}"
+msgstr "Архівованих чатів у кеші: {count}"
+
+#: globalPlugins/codexStatusAnnouncer/chatHistoryDialog.py:70
+msgid "Archived chats have not been loaded. Open {agent} Settings, then Archived chats."
+msgstr "Архівовані чати ще не завантажено. Відкрийте налаштування {agent}, потім розділ архівованих чатів."
+
+#: globalPlugins/codexStatusAnnouncer/chatHistoryDialog.py:32
+msgid "Archived chats:"
+msgstr "Архівовані чати:"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:286
+#: globalPlugins/codexStatusAnnouncer/core.py:297
+msgid "Archived task {threadId}"
+msgstr "Архівоване завдання {threadId}"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2997
+msgid "Attached: {files}"
+msgstr "Прикріплено: {files}"
+
+#: globalPlugins/codexStatusAnnouncer/attachmentDiagnostics.py:354
+msgid "Attachment menu diagnostics captured. Save a support report to share them."
+msgstr "Діагностичні дані меню вкладень зібрано. Щоб поділитися ними, збережіть звіт для служби підтримки."
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2392
+msgid "Attachment menu diagnostics:"
+msgstr "Діагностика меню вкладень:"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:728
+msgid "Available placeholders: {message}, {activity}, {seconds}, and {duration}."
+msgstr "Доступні заповнювачі: {message}, {activity}, {seconds} і {duration}."
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:666
+msgid "Background progress &interval (seconds):"
+msgstr "Інтервал повідомлень про перебіг &фонової роботи (секунди):"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:121
+msgid "Background progress one"
+msgstr "Перебіг фонової роботи, сигнал 1"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:122
+msgid "Background progress two"
+msgstr "Перебіг фонової роботи, сигнал 2"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:794
+#: globalPlugins/codexStatusAnnouncer/__init__.py:796
+msgid "Balanced"
+msgstr "Збалансований"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:586
+msgid "Balanced — concise activity changes and results"
+msgstr "Збалансований — стислий опис змін активності й результатів"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:601
+msgid "Braille detail (&B), independent of speech:"
+msgstr "Деталізація брайля (&B), незалежно від мовлення:"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6921
+msgid "Braille enabled: {value}"
+msgstr "Брайль увімкнено: {value}"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6869
+msgid "Braille history"
+msgstr "Історія брайлівського виводу"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:696
+msgid "braille only"
+msgstr "тільки брайль"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:706
+msgid "Braille only"
+msgstr "Тільки брайль"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:736
+msgid "Browser Access"
+msgstr "Доступ до браузера"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:118
+msgid "Build and test"
+msgstr "Збирання й тестування"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:2185
+msgid "Build failed"
+msgstr "Не вдалося зібрати"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:683
+msgid "Builds, compilation, and tests"
+msgstr "Збирання, компіляція й тестування"
+
+#: appModules/chatgpt.py:874
+msgid "Capture diagnostics for the open Add files and more menu"
+msgstr "Зібрати діагностичні дані відкритого меню «Додати файли та інше»"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:2186
+msgid "Changes finished"
+msgstr "Внесення змін завершено"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:4018
+msgid "Chat action"
+msgstr "Дія з чатом"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:4005
+msgid "Chat action cancelled because the ChatGPT view changed or closed"
+msgstr "Дію з чатом скасовано через зміну або закриття подання ChatGPT"
+
+#: appModules/chatgpt.py:752
+msgid "Chat archived. Could not restore focus in the list"
+msgstr "Чат архівовано. Не вдалося відновити фокус у списку"
+
+#: appModules/chatgpt.py:748
+msgid "Chat archived. No other chats in this list"
+msgstr "Чат архівовано. У списку немає інших чатів"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6995
+msgid "Chat history could not be loaded from this view"
+msgstr "Не вдалося завантажити історію чатів із цього подання"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:7082
+msgid "Chat history could not be opened"
+msgstr "Не вдалося відкрити історію чатів"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6965
+msgid "Chat history is already opening"
+msgstr "Історія чатів уже відкривається"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6961
+msgid "Chat history is not available in the current view"
+msgstr "Історія чатів недоступна в поточному поданні"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2288
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2574
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3623
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3641
+#: globalPlugins/codexStatusAnnouncer/__init__.py:4583
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6840
+#: globalPlugins/codexStatusAnnouncer/__init__.py:7025
+#: globalPlugins/codexStatusAnnouncer/messageListDialog.py:62
+msgid "ChatGPT"
+msgstr "ChatGPT"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:5382
+msgid "ChatGPT closed or changed; nothing was chosen"
+msgstr "ChatGPT закрито або його подання змінилося; нічого не вибрано"
+
+#: appModules/chatgpt.py:400 globalPlugins/codexStatusAnnouncer/__init__.py:522
+msgid "ChatGPT Desktop Access"
+msgstr "Доступний ChatGPT Desktop"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6870
+msgid "ChatGPT Desktop Access announcement history"
+msgstr "Історія оголошень доповнення «Доступний ChatGPT Desktop»"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6883
+msgid "ChatGPT Desktop Access diagnostics"
+msgstr "Діагностика доповнення «Доступний ChatGPT Desktop»"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:930
+msgid "ChatGPT Desktop Access is not currently running"
+msgstr "Доповнення «Доступний ChatGPT Desktop» наразі не працює"
+
+#: appModules/chatgpt.py:667
+msgid "ChatGPT Desktop Access is not ready"
+msgstr "Доповнення «Доступний ChatGPT Desktop» не готове до роботи"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:494
+msgid ""
+"ChatGPT Desktop Access sanitized support report\n"
+"Generated: {generated}\n"
+"NVDA version: {nvdaVersion}\n"
+"\n"
+"{report}\n"
+msgstr ""
+"Звіт для служби підтримки доповнення «Доступний ChatGPT Desktop» без конфіденційних даних\n"
+"Створено: {generated}\n"
+"Версія NVDA: {nvdaVersion}\n"
+"\n"
+"{report}\n"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:950
+msgid "ChatGPT Desktop Access settings exported"
+msgstr "Налаштування доповнення «Доступний ChatGPT Desktop» експортовано"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6934
+msgid "ChatGPT Desktop Access — compatibility self-test"
+msgstr "Доступний ChatGPT Desktop — самоперевірка сумісності"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:925
+msgid "ChatGPT Desktop Access — complete release history"
+msgstr "Доступний ChatGPT Desktop — повна історія випусків"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:914
+msgid "ChatGPT Desktop Access — current release notes"
+msgstr "Доступний ChatGPT Desktop — примітки до поточного випуску"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:1878
+msgid "ChatGPT Desktop Access — what's new"
+msgstr "Доступний ChatGPT Desktop — що нового"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2732
+msgid "ChatGPT Desktop Access: ChatGPT was updated, and some add-on features may not work until the add-on is updated. Details are in the support report."
+msgstr "Доступний ChatGPT Desktop: ChatGPT оновлено, тому деякі функції доповнення можуть не працювати до його оновлення. Подробиці у звіті для служби підтримки."
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:5393
+msgid "ChatGPT is not in the foreground; nothing was chosen"
+msgstr "ChatGPT не на передньому плані; нічого не вибрано"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:2186
+msgid "Checking files"
+msgstr "Перевірка файлів"
+
+#: appModules/chatgpt.py:854
+msgid "Clear Codex announcement history"
+msgstr "Очистити історію оголошень Codex"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:632
+msgid "Click volume (&Z):"
+msgstr "Гучність клацань (&Z):"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:628
+msgid "Clicks — soft percussive earcons"
+msgstr "Клацання — м’які ударні звукові сигнали"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2574
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3623
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3641
+#: globalPlugins/codexStatusAnnouncer/__init__.py:4583
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6840
+#: globalPlugins/codexStatusAnnouncer/__init__.py:7025
+msgid "Codex"
+msgstr "Codex"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6875
+msgid "Codex announcement history cleared"
+msgstr "Історію оголошень Codex очищено"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6859
+msgid "Codex announcements paused"
+msgstr "Оголошення Codex призупинено"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6859
+msgid "Codex announcements resumed"
+msgstr "Оголошення Codex відновлено"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6854
+msgid "Codex announcements: {mode}"
+msgstr "Оголошення Codex: {mode}"
+
+#: globalPlugins/codexStatusAnnouncer/chatHistoryDialog.py:69
+msgid "Codex archived chats could not be loaded from local session history."
+msgstr "Не вдалося завантажити архівовані чати Codex із локальної історії сеансів."
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6919
+msgid "Codex monitoring attached: {value}"
+msgstr "Підключено відстеження Codex: {value}"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6880
+msgid "Codex privacy redaction off"
+msgstr "Приховування конфіденційних даних Codex вимкнено"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6880
+msgid "Codex privacy redaction on"
+msgstr "Приховування конфіденційних даних Codex увімкнено"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:115
+msgid "Command"
+msgstr "Команда"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:2187
+msgid "Command and web search finished"
+msgstr "Виконання команди й пошук в інтернеті завершено"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:124
+msgid "Command failed"
+msgstr "Не вдалося виконати команду"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:123
+msgid "Command finished"
+msgstr "Виконання команди завершено"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:122
+msgid "Command still running, 10 seconds"
+msgstr "Команда досі виконується, 10 секунд"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:121
+msgid "Command still running, 5 seconds"
+msgstr "Команда досі виконується, 5 секунд"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:680
+msgid "Commands"
+msgstr "Команди"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:120
+msgid "Commentary"
+msgstr "Коментар"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:2187
+msgid "Compilation finished"
+msgstr "Компіляцію завершено"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:2188
+msgid "Compiling"
+msgstr "Компіляція"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:123
+msgid "Completion"
+msgstr "Завершення"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:685
+msgid "Completions and failures"
+msgstr "Завершення й помилки"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:602
+#: globalPlugins/codexStatusAnnouncer/__init__.py:802
+msgid "Concise"
+msgstr "Стислий"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:662
+msgid "Configure background timing, then choose each activity category to review its enabled state and output route."
+msgstr "Налаштуйте часові параметри фонової роботи, а потім виберіть кожну категорію активності, щоб переглянути її стан і канал виводу."
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2324
+msgid "Conversation message list is disabled in ChatGPT Desktop Access settings"
+msgstr "Список повідомлень розмови вимкнено в налаштуваннях доповнення «Доступний ChatGPT Desktop»"
+
+#: globalPlugins/codexStatusAnnouncer/messageListDialog.py:14
+msgid "Conversation messages"
+msgstr "Повідомлення розмови"
+
+#: appModules/chatgpt.py:878
+msgid "Copy latest full Codex progress"
+msgstr "Копіювати останнє повне повідомлення про перебіг роботи Codex"
+
+#: appModules/chatgpt.py:866
+msgid "Copy sanitized ChatGPT Desktop Access diagnostics"
+msgstr "Копіювати діагностичні дані доповнення «Доступний ChatGPT Desktop» без конфіденційних даних"
+
+#: appModules/chatgpt.py:722
+msgid "Could not activate Archive chat"
+msgstr "Не вдалося активувати дію «Архівувати чат»"
+
+#: appModules/chatgpt.py:757
+msgid "Could not confirm that the chat was archived"
+msgstr "Не вдалося підтвердити архівування чату"
+
+#: appModules/chatgpt.py:595
+msgid "Could not expand {section}"
+msgstr "Не вдалося розгорнути {section}"
+
+#: appModules/chatgpt.py:579 appModules/chatgpt.py:587
+msgid "Could not move focus in the sidebar"
+msgstr "Не вдалося перемістити фокус на бічній панелі"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6887
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6907
+msgid "Could not open the clipboard"
+msgstr "Не вдалося відкрити буфер обміну"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:799
+#: globalPlugins/codexStatusAnnouncer/__init__.py:801
+msgid "Developer"
+msgstr "Для розробників"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:577
+msgid "Developer — complete normalized commands and progress"
+msgstr "Для розробників — повні нормалізовані команди й повідомлення про перебіг роботи"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:781
+msgid "disabled"
+msgstr "вимкнено"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:2188
+msgid "Editing"
+msgstr "Редагування"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:2188
+msgid "Editing code"
+msgstr "Редагування коду"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:117
+msgid "Editing file"
+msgstr "Редагування файлу"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6929
+msgid "Embedded browser focus detected: {value}"
+msgstr "Виявлено фокус у вбудованому браузері: {value}"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6926
+msgid "Embedded browser loading announcements: {value}"
+msgstr "Оголошення завантаження у вбудованому браузері: {value}"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:543
+msgid "Enable &braille flash messages"
+msgstr "Увімкнути швидкі &брайлівські повідомлення"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:542
+msgid "Enable &speech announcements"
+msgstr "Увімкнути мовленн&єві оголошення"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:548
+msgid "Enable native conversation &message list"
+msgstr "Увімкнути &нативний список повідомлень розмови"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:755
+msgid "Enable sanitized dia&gnostic logging"
+msgstr "Увімкнути діагностичне &журналювання без конфіденційних даних"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:781
+msgid "enabled"
+msgstr "увімкнено"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3960
+msgid "Ending voice mode"
+msgstr "Завершення голосового режиму"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:593
+msgid "Enhanced — speak pipes and redirects naturally"
+msgstr "Розширена — природне промовляння конвеєрів і перенаправлень"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:794
+msgid "Essential"
+msgstr "Основний"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:585
+msgid "Essential — thinking, attention, failures, and task completion"
+msgstr "Основний — обмірковування, потреба в увазі, помилки й завершення завдань"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:936
+msgid "Export ChatGPT Desktop Access settings"
+msgstr "Експортувати налаштування доповнення «Доступний ChatGPT Desktop»"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:124
+msgid "Failure"
+msgstr "Помилка"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:117
+msgid "File"
+msgstr "Файл"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:682
+msgid "File activity"
+msgstr "Активність із файлами"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:2189
+msgid "File edit finished"
+msgstr "Редагування файлу завершено"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:2189
+msgid "File operations"
+msgstr "Операції з файлом"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:2189
+msgid "File updated"
+msgstr "Файл оновлено"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:2190
+msgid "Finished"
+msgstr "Завершено"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6853
+#: globalPlugins/codexStatusAnnouncer/__init__.py:798
+#: globalPlugins/codexStatusAnnouncer/__init__.py:802
+#: globalPlugins/codexStatusAnnouncer/__init__.py:804
+msgid "Full"
+msgstr "Повний"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:592
+msgid "Full speech command &punctuation:"
+msgstr "&Пунктуація команд у повному режимі мовлення:"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:602
+msgid "Full — complete commands and progress"
+msgstr "Повний — повні команди й повідомлення про перебіг роботи"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:570
+msgid "Full — uses the Full speech profile below"
+msgstr "Повний — використовує вибраний нижче профіль повного мовлення"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:536
+msgid "General"
+msgstr "Загальні"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:2190
+msgid "Generating"
+msgstr "Генерування"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:2190
+msgid "Generation finished"
+msgstr "Генерування завершено"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6918
+msgid "Global plugin loaded: yes"
+msgstr "Глобальний плагін завантажено: так"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:120
+msgid "I am inspecting the current task."
+msgstr "Перевіряю поточне завдання."
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:747
+msgid "Idle compatibility &polling interval (milliseconds):"
+msgstr "Інтервал перевірки сумісності під час простою (мілісекунди) (&P):"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:954
+msgid "Import ChatGPT Desktop Access settings"
+msgstr "Імпортувати налаштування «Доступний ChatGPT Desktop»"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:602
+#: globalPlugins/codexStatusAnnouncer/__init__.py:794
+#: globalPlugins/codexStatusAnnouncer/__init__.py:802
+msgid "Informative"
+msgstr "Інформативний"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:587
+msgid "Informative — Balanced plus filenames, counts, and timing"
+msgstr "Інформативний — збалансований із назвами файлів, кількістю й тривалістю"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:938
+#: globalPlugins/codexStatusAnnouncer/__init__.py:955
+msgid "JSON files (*.json)|*.json"
+msgstr "Файли JSON (*.json)|*.json"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:611
+msgid "Keep &conversation reading stable for speech and Braille during live updates"
+msgstr "Забезпечувати стабільне &читання розмови мовленням і брайлем під час оновлень у реальному часі"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6932
+msgid "Last inspection error: {value}"
+msgstr "Остання помилка перевірки: {value}"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6914
+msgid "Latest full Codex progress copied"
+msgstr "Останнє повне повідомлення про перебіг роботи Codex скопійовано"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:593
+msgid "Literal — name command symbols"
+msgstr "Буквальна — називати символи команд"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3653
+msgid "Loaded {count} currently available {agent} recent chats"
+msgstr "Завантажено доступні нещодавні чати {agent}: {count}"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3649
+msgid "Loaded {count} {agent} recent chats. More are available; open history again to continue loading"
+msgstr "Завантажено нещодавні чати {agent}: {count}. Є й інші; відкрийте історію знову, щоб продовжити завантаження"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3633
+msgid "Loading additional {agent} recent chats"
+msgstr "Завантаження додаткових нещодавніх чатів {agent}"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:4462
+msgid "Loading complete"
+msgstr "Завантаження завершено"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:4443
+msgid "Loading page"
+msgstr "Завантаження сторінки"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:633
+msgid "Loud"
+msgstr "Гучний"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:670
+msgid "Maximum background activity (&minutes):"
+msgstr "Максимальна тривалість фонової активності (&хвилини):"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:597
+msgid "Maximum Full speech command &length:"
+msgstr "Максимальна довжина команди в повному режимі мовлення (&L):"
+
+#: globalPlugins/codexStatusAnnouncer/messageListDialog.py:64
+msgid "Message {number}, {speaker}: {preview}"
+msgstr "Повідомлення {number}, {speaker}: {preview}"
+
+#: globalPlugins/codexStatusAnnouncer/messageListDialog.py:24
+msgid "Messages, oldest to newest:"
+msgstr "Повідомлення, від найстаріших до найновіших:"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3953
+msgid "Microphone control is unavailable. Start voice mode first"
+msgstr "Керування мікрофоном недоступне. Спочатку запустіть голосовий режим"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3924
+msgid "Microphone muted"
+msgstr "Мікрофон вимкнено"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3939
+msgid "Microphone state could not be confirmed"
+msgstr "Не вдалося підтвердити стан мікрофона"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3925
+msgid "Microphone unmuted"
+msgstr "Мікрофон увімкнено"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6853
+#: globalPlugins/codexStatusAnnouncer/__init__.py:793
+msgid "Minimal"
+msgstr "Мінімальний"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:569
+msgid "Minimal — uses the Minimal speech profile below"
+msgstr "Мінімальний — використовує вибраний нижче профіль мінімального мовлення"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:127
+msgid "Monitoring active"
+msgstr "Відстеження активне"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:128
+msgid "Monitoring inactive"
+msgstr "Відстеження неактивне"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3645
+msgid "More recent chats could not be loaded. Showing the {count} currently available {agent} chats"
+msgstr "Не вдалося завантажити більше нещодавніх чатів. Показано доступні чати {agent}: {count}"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:4591
+msgid "More than one recent chat has this title. Choose one from the native Recents list"
+msgstr "Кілька нещодавніх чатів мають таку назву. Виберіть потрібний у власному списку нещодавніх чатів програми"
+
+#: appModules/chatgpt.py:711
+msgid "Move to a chat in the sidebar to archive it"
+msgstr "Перейдіть до чату на бічній панелі, щоб архівувати його"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3024
+msgid "Move to ChatGPT before switching modes"
+msgstr "Перейдіть до ChatGPT перед перемиканням режимів"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2746
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2813
+msgid "Move to ChatGPT first"
+msgstr "Спочатку перейдіть до ChatGPT"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:7074
+msgid "Move to ChatGPT or Codex before opening chat history"
+msgstr "Перейдіть до ChatGPT або Codex перед відкриттям історії чатів"
+
+#: appModules/chatgpt.py:683
+msgid "Move to the first chat in Recents"
+msgstr "Перейти до першого нещодавнього чату"
+
+#: appModules/chatgpt.py:679
+msgid "Move to the first project in the sidebar"
+msgstr "Перейти до першого проєкту на бічній панелі"
+
+#: appModules/chatgpt.py:807
+msgid "Mute or unmute the ChatGPT microphone"
+msgstr "Вимкнути або увімкнути мікрофон ChatGPT"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3961
+msgid "Muting microphone"
+msgstr "Вимкнення мікрофона"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6925
+msgid "Native embedded browser navigation: yes"
+msgstr "Нативна навігація у вбудованому браузері: так"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:4667
+msgid "New chat opened"
+msgstr "Відкрито новий чат"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6919
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6920
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6921
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6927
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6930
+msgid "no"
+msgstr "ні"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2124
+msgid "No active task timer"
+msgstr "Немає активного таймера завдання"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:1948
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6863
+msgid "No activity announcement history is available"
+msgstr "Історія оголошень про активність недоступна"
+
+#: globalPlugins/codexStatusAnnouncer/chatHistoryDialog.py:67
+msgid "No archived {agent} chats"
+msgstr "Немає архівованих чатів {agent}"
+
+#: appModules/chatgpt.py:661
+msgid "No chats found in Recents"
+msgstr "Нещодавніх чатів не знайдено"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6904
+msgid "No complete Codex progress message is available"
+msgstr "Немає повного повідомлення про перебіг роботи Codex"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:550
+msgid "No keyboard shortcut is assigned by default. To open the list, assign Open the current conversation's messages in a native list in NVDA Input Gestures. The command works while ChatGPT is focused."
+msgstr "Початково клавіатурну команду не призначено. Щоб відкривати список, призначте команду «Відкрити повідомлення поточної розмови в нативному списку» в діалозі «Жести вводу» NVDA. Команда працює, коли ChatGPT у фокусі."
+
+#: globalPlugins/codexStatusAnnouncer/chatHistoryDialog.py:129
+#: globalPlugins/codexStatusAnnouncer/chatHistoryDialog.py:148
+msgid "No matching {agent} chats"
+msgstr "Немає відповідних чатів {agent}"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2990
+msgid "No message field with Add files and more is shown here"
+msgstr "Тут немає поля повідомлення з меню «Додати файли та інше»"
+
+#: appModules/chatgpt.py:660
+msgid "No projects found in the sidebar"
+msgstr "На бічній панелі не знайдено проєктів"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2282
+msgid "No recent chat messages are available"
+msgstr "Немає доступних нещодавніх повідомлень чату"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:7041
+msgid "No {agent} chats are cached yet. Wait a moment and try again"
+msgstr "У кеші ще немає чатів {agent}. Зачекайте трохи й повторіть спробу"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:593
+#: globalPlugins/codexStatusAnnouncer/__init__.py:633
+msgid "Normal"
+msgstr "Звичайний"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2393
+msgid "not captured"
+msgstr "не зафіксовано"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2606
+msgid "not open"
+msgstr "не відкрито"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2992
+msgid "Nothing is attached to the message"
+msgstr "До повідомлення нічого не прикріплено"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:696
+msgid "off"
+msgstr "вимкнено"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:706
+msgid "Off"
+msgstr "Вимкнено"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2285
+msgid "Only {count} recent chat messages are available"
+msgstr "Доступно лише {count} останніх повідомлень чату"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2330
+msgid "Open a ChatGPT or Codex conversation before viewing messages"
+msgstr "Відкрийте розмову в ChatGPT або Codex, перш ніж переглядати повідомлення"
+
+#: appModules/chatgpt.py:825
+msgid "Open and focus the ChatGPT and Codex mode selector"
+msgstr "Відкрити меню вибору режиму ChatGPT і Codex та перемістити в нього фокус"
+
+#: globalPlugins/codexStatusAnnouncer/chatHistoryDialog.py:157
+msgid "Open archived chat"
+msgstr "Відкрити архівований чат"
+
+#: globalPlugins/codexStatusAnnouncer/attachmentDiagnostics.py:129
+msgid "Open ChatGPT and its Add files and more menu first"
+msgstr "Спочатку відкрийте ChatGPT і меню «Додати файли та інше»"
+
+#: appModules/chatgpt.py:886
+msgid "Open ChatGPT usage and credits"
+msgstr "Відкрити відомості про використання й кредити ChatGPT"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:763
+msgid "Open help and account pages, save sanitized troubleshooting information, or transfer add-on settings."
+msgstr "Відкривайте довідку й сторінки облікового запису, зберігайте діагностичні дані без конфіденційної інформації або переносьте налаштування доповнення."
+
+#: appModules/chatgpt.py:894
+msgid "Open searchable and arrow-navigable ChatGPT or Codex chat history"
+msgstr "Відкрити історію чатів ChatGPT або Codex із пошуком і навігацією клавішами зі стрілками"
+
+#: appModules/chatgpt.py:799
+msgid "Open the current conversation's messages in a native list"
+msgstr "Відкрити повідомлення поточної розмови в нативному списку"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6973
+msgid "Opening chat history"
+msgstr "Відкриття історії чатів"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6937
+#: globalPlugins/codexStatusAnnouncer/__init__.py:910
+msgid "Opening ChatGPT usage and credits. No purchase will be made automatically."
+msgstr "Відкриття відомостей про використання й кредити ChatGPT. Покупки не здійснюватимуться автоматично."
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:1506
+msgid "Opens attachment options. In Codex, Enter or Space can move to the native attachment menu when available."
+msgstr "Відкриває параметри вкладень. У Codex клавіші Enter або Пробіл можуть перемістити фокус до власного меню вкладень програми, якщо воно доступне."
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:1508
+msgid "Opens permission choices. Press Enter or Space to open, then use arrow keys and Enter."
+msgstr "Відкриває варіанти дозволів. Натисніть Enter або Пробіл, щоб відкрити меню, потім скористайтеся клавішами зі стрілками й Enter."
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:1507
+msgid "Opens the model and reasoning choices. Press Enter or Space to open, then use the native menu to choose."
+msgstr "Відкриває параметри вибору моделі й обмірковування. Натисніть Enter або Пробіл, щоб відкрити меню, і зробіть вибір у ньому."
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:126
+msgid "Other progress"
+msgstr "Інший перебіг роботи"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:687
+msgid "Other recognized progress"
+msgstr "Інші розпізнані повідомлення про перебіг роботи"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:705
+msgid "Output &route for this category:"
+msgstr "Канал виводу для &цієї категорії:"
+
+#: appModules/chatgpt.py:838
+msgid "Pause or resume Codex announcements"
+msgstr "Призупинити або відновити оголошення Codex"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:686
+msgid "Permission and input requests"
+msgstr "Запити дозволів і введення даних"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:125
+msgid "Permission required"
+msgstr "Потрібен дозвіл"
+
+#: globalPlugins/codexStatusAnnouncer/chatHistoryDialog.py:160
+msgid "Pin or unpin chat"
+msgstr "Закріпити або відкріпити чат"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:688
+msgid "Plain-language commentary"
+msgstr "Коментарі звичайною мовою"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:624
+msgid "Play &progress sounds for enabled announcements"
+msgstr "Відтворювати &звуки перебігу роботи для увімкнених оголошень"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:637
+msgid "Play a continuous &Working sound while ChatGPT or Codex is busy"
+msgstr "Відтворювати безперервн&ий звук роботи, поки ChatGPT або Codex зайнятий"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:649
+msgid "Play a distinct sound when a prompt is &submitted"
+msgstr "Відтвор&ювати окремий звук під час надсилання запиту"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:622
+msgid "Play a sound for task &completion or failure"
+msgstr "Відтворювати звук у разі завершення завдання або помилки (&C)"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:653
+msgid "Play sounds when ChatGPT or Codex &monitoring becomes active or inactive"
+msgstr "Відтворювати звуки під час &увімкнення або вимкнення відстеження ChatGPT чи Codex"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:4369
+msgid "Plugin installation complete"
+msgstr "Встановлення плагіна завершено"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:4367
+msgid "Plugin installation in progress"
+msgstr "Встановлення плагіна триває"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:4371
+msgid "Plugin installation {percent} percent"
+msgstr "Встановлення плагіна: {percent} відсотків"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:716
+msgid "Preview action (&V):"
+msgstr "Дія для попереднього перегляду (&V):"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:731
+msgid "Preview selected &sound"
+msgstr "Прос&лухати вибраний звук"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:733
+msgid "Preview selected s&peech"
+msgstr "Прослухати вибране &мовлення"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6719
+#: globalPlugins/codexStatusAnnouncer/core.py:2191
+msgid "Processing"
+msgstr "Опрацювання"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:574
+msgid "Profile used for &Full speech:"
+msgstr "Профіль повно&го мовлення:"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:583
+msgid "Profile used for &Minimal speech:"
+msgstr "Профіль мінімал&ьного мовлення:"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:627
+msgid "Progress sound style (&J):"
+msgstr "Стиль звуків перебігу роботи (&J):"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:129
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6177
+msgid "Prompt submitted"
+msgstr "Запит надіслано"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:479
+msgid "purchase more credits in ChatGPT usage settings"
+msgstr "придбати додаткові кредити в налаштуваннях використання ChatGPT"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:799
+msgid "Raw"
+msgstr "Необроблений"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:578
+msgid "Raw — exact exposed Codex progress text"
+msgstr "Необроблений — точний текст повідомлень про перебіг роботи, який надає Codex"
+
+#: appModules/chatgpt.py:787
+msgid "Read the eighth-most-recent ChatGPT message"
+msgstr "Прочитати восьме з кінця повідомлення ChatGPT"
+
+#: appModules/chatgpt.py:775
+msgid "Read the fifth-most-recent ChatGPT message"
+msgstr "Прочитати п’яте з кінця повідомлення ChatGPT"
+
+#: appModules/chatgpt.py:771
+msgid "Read the fourth-most-recent ChatGPT message"
+msgstr "Прочитати четверте з кінця повідомлення ChatGPT"
+
+#: appModules/chatgpt.py:759
+msgid "Read the most recent ChatGPT message"
+msgstr "Прочитати останнє повідомлення ChatGPT"
+
+#: appModules/chatgpt.py:821
+msgid "Read the native task timer"
+msgstr "Прочитати вбудований таймер завдання"
+
+#: appModules/chatgpt.py:846
+msgid "Read the next Codex announcement"
+msgstr "Прочитати наступне оголошення Codex"
+
+#: appModules/chatgpt.py:791
+msgid "Read the ninth-most-recent ChatGPT message"
+msgstr "Прочитати дев’яте з кінця повідомлення ChatGPT"
+
+#: appModules/chatgpt.py:842
+msgid "Read the previous Codex announcement"
+msgstr "Прочитати попереднє оголошення Codex"
+
+#: appModules/chatgpt.py:763
+msgid "Read the second-most-recent ChatGPT message"
+msgstr "Прочитати друге з кінця повідомлення ChatGPT"
+
+#: appModules/chatgpt.py:783
+msgid "Read the seventh-most-recent ChatGPT message"
+msgstr "Прочитати сьоме з кінця повідомлення ChatGPT"
+
+#: appModules/chatgpt.py:779
+msgid "Read the sixth-most-recent ChatGPT message"
+msgstr "Прочитати шосте з кінця повідомлення ChatGPT"
+
+#: appModules/chatgpt.py:795
+msgid "Read the tenth-most-recent ChatGPT message"
+msgstr "Прочитати десяте з кінця повідомлення ChatGPT"
+
+#: appModules/chatgpt.py:767
+msgid "Read the third-most-recent ChatGPT message"
+msgstr "Прочитати третє з кінця повідомлення ChatGPT"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:2191
+msgid "Reading"
+msgstr "Читання"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:2191
+msgid "Reading finished"
+msgstr "Читання завершено"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3619
+msgid "Recent chat history is already loading"
+msgstr "Історія нещодавніх чатів уже завантажується"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3673
+msgid "Recent chat history loading stopped because ChatGPT is no longer focused"
+msgstr "Завантаження історії нещодавніх чатів зупинено, оскільки ChatGPT більше не у фокусі"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2256
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2279
+msgid "Recent chat messages could not be read"
+msgstr "Не вдалося прочитати нещодавні повідомлення чату"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6923
+msgid "Recent chats cached: {count}"
+msgstr "Нещодавніх чатів у кеші: {count}"
+
+#: globalPlugins/codexStatusAnnouncer/chatHistoryDialog.py:29
+msgid "Recent chats:"
+msgstr "Нещодавні чати:"
+
+#: globalPlugins/codexStatusAnnouncer/messageListDialog.py:99
+msgid "Refreshing conversation messages…"
+msgstr "Оновлення повідомлень розмови…"
+
+#: appModules/chatgpt.py:830
+msgid "Report current Codex activity or repeat the latest message"
+msgstr "Повідомити про поточну активність Codex або повторити останнє повідомлення"
+
+#: appModules/chatgpt.py:817
+msgid "Report the files and tools attached to the ChatGPT message"
+msgstr "Повідомити про файли й інструменти, прикріплені до повідомлення ChatGPT"
+
+#: appModules/chatgpt.py:811
+msgid "Report whether ChatGPT's message field is set to Chat or Work; press twice to switch"
+msgstr "Повідомити, який режим вибрано для поля повідомлення ChatGPT — «Чат» чи «Робота»; подвійне натискання перемикає режим"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:811
+msgid "Review selected profiles (&S): {summary}"
+msgstr "Переглянути вибрані профілі (&S): {summary}"
+
+#: appModules/chatgpt.py:882
+msgid "Run ChatGPT Desktop Access compatibility self-test"
+msgstr "Запустити самоперевірку сумісності доповнення «Доступний ChatGPT Desktop»"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:115
+#: globalPlugins/codexStatusAnnouncer/__init__.py:872
+msgid "Running command"
+msgstr "Виконання команди"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:595
+msgid "running commands"
+msgstr "виконує команди"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:118
+msgid "Running tests"
+msgstr "Виконання тестів"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:595
+msgid "running tests"
+msgstr "виконує тести"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:508
+msgid "Sanitized ChatGPT Desktop Access support report saved"
+msgstr "Звіт для служби підтримки доповнення «Доступний ChatGPT Desktop» без конфіденційних даних збережено"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6894
+msgid "Sanitized Codex diagnostics copied"
+msgstr "Діагностичні дані Codex без конфіденційної інформації скопійовано"
+
+#: appModules/chatgpt.py:870
+msgid "Save a sanitized ChatGPT Desktop Access support report"
+msgstr "Зберегти звіт для служби підтримки доповнення «Доступний ChatGPT Desktop» без конфіденційних даних"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:486
+msgid "Save sanitized ChatGPT Desktop Access support report"
+msgstr "Зберегти звіт для служби підтримки доповнення «Доступний ChatGPT Desktop» без конфіденційних даних"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:772
+msgid "Save sanitized support &report…"
+msgstr "Зберегти звіт для служби підтримки без конфіденційних даних (&R)…"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:116
+msgid "Search"
+msgstr "Пошук"
+
+#: globalPlugins/codexStatusAnnouncer/chatHistoryDialog.py:26
+msgid "Search chats:"
+msgstr "Пошук чатів:"
+
+#: globalPlugins/codexStatusAnnouncer/messageListDialog.py:21
+msgid "Search messages:"
+msgstr "Пошук повідомлень:"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:596
+msgid "searching"
+msgstr "шукає"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:116
+msgid "Searching the web"
+msgstr "Пошук в інтернеті"
+
+#: globalPlugins/codexStatusAnnouncer/messageListDialog.py:27
+msgid "Selected message text:"
+msgstr "Текст вибраного повідомлення:"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:805
+msgid "Selected speech profile: {detail} — {profile}. Selected Braille detail: {braille}, independent of speech."
+msgstr "Вибраний профіль мовлення: {detail} — {profile}. Вибрана деталізація брайля: {braille}, незалежно від мовлення."
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:537
+msgid "Settings are organized into pages. Press Control+Tab or Shift+Control+Tab to change pages. Select Apply or OK to save changes. Speech profile and Braille detail settings are on the Speech and Braille page."
+msgstr "Налаштування поділено на сторінки. Натискайте Control+Tab або Shift+Control+Tab для переходу між ними. Натисніть «Застосувати» або «Гаразд», щоб зберегти зміни. Параметри профілю мовлення й деталізації брайля містяться на сторінці «Мовлення і брайль»."
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:948
+msgid "Settings could not be exported"
+msgstr "Не вдалося експортувати налаштування"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:987
+msgid "Settings could not be imported"
+msgstr "Не вдалося імпортувати налаштування"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:989
+msgid "Settings imported and loaded into this panel."
+msgstr "Налаштування імпортовано й завантажено в цю панель."
+
+#: appModules/chatgpt.py:850
+msgid "Show Codex announcement history"
+msgstr "Показати історію оголошень Codex"
+
+#: appModules/chatgpt.py:862
+msgid "Show sanitized ChatGPT Desktop Access diagnostics"
+msgstr "Показати діагностичні дані доповнення «Доступний ChatGPT Desktop» без конфіденційної інформації"
+
+#: appModules/chatgpt.py:486
+msgid "Sidebar hidden"
+msgstr "Бічну панель приховано"
+
+#: appModules/chatgpt.py:486
+msgid "Sidebar shown"
+msgstr "Бічну панель показано"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:633
+msgid "Soft"
+msgstr "Тихий"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6922
+msgid "Sound inventory: {count} files"
+msgstr "Наявні звуки: {count} файлів"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:696
+msgid "sound only"
+msgstr "лише звук"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:706
+msgid "Sound only"
+msgstr "Лише звук"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:621
+msgid "Sounds"
+msgstr "Звуки"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:563
+msgid "Speech and Braille"
+msgstr "Мовлення і брайль"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6920
+msgid "Speech enabled: {value}"
+msgstr "Мовлення увімкнено: {value}"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6867
+msgid "Speech history"
+msgstr "Історія мовлення"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:696
+msgid "speech only"
+msgstr "лише мовлення"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:706
+msgid "Speech only"
+msgstr "Лише мовлення"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:1044
+msgid "Speech profile settings reset. Select OK to save."
+msgstr "Налаштування профілю мовлення скинуто. Натисніть «Гаразд», щоб зберегти зміни."
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:564
+msgid "Speech uses one active profile at a time. Active speech detail selects Minimal or Full, and the two profile choices are saved separately. Braille detail is independent of speech."
+msgstr "Одночасно використовується один профіль мовлення. Поточна деталізація мовлення визначає, який режим використовується — мінімальний чи повний. Профілі для обох режимів зберігаються окремо. Деталізація брайля не залежить від мовлення."
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:799
+msgid "Standard"
+msgstr "Стандартний"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:576
+msgid "Standard — action, target, counts, and useful timing"
+msgstr "Стандартний — дія, ціль, кількість і корисні часові відомості"
+
+#: appModules/chatgpt.py:803
+msgid "Start or end ChatGPT voice mode"
+msgstr "Запустити або завершити голосовий режим ChatGPT"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3959
+msgid "Starting voice mode"
+msgstr "Запуск голосового режиму"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2977
+msgid "Suggestions: {count}"
+msgstr "Пропозицій: {count}"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:762
+msgid "Support"
+msgstr "Підтримка"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:751
+msgid "Supported application &names, comma separated:"
+msgstr "Назви підтримуваних програм, розділені комами (&N):"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:2192
+msgid "Task canceled"
+msgstr "Завдання скасовано"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:2192
+msgid "Task finished"
+msgstr "Завдання завершено"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:658
+msgid "Test command progress sound (&K)"
+msgstr "Перевірити звук перебігу виконання команди (&K)"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:560
+msgid "Test current announcement outputs (&T)"
+msgstr "Перевірити поточні канали виводу оголошень (&T)"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:2192
+msgid "Tests"
+msgstr "Тести"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:2193
+msgid "Tests failed"
+msgstr "Тести не пройдено"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:2193
+msgid "Tests passed"
+msgstr "Тести пройдено"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:488
+msgid "Text files (*.txt)|*.txt"
+msgstr "Текстові файли (*.txt)|*.txt"
+
+#: appModules/chatgpt.py:673
+msgid "That ChatGPT Desktop Access command could not be completed"
+msgstr "Не вдалося виконати цю команду доповнення «Доступний ChatGPT Desktop»"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2755
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2802
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3017
+msgid "The Chat and Work switch could not be read"
+msgstr "Не вдалося прочитати стан перемикача режимів «Чат» і «Робота»"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3015
+msgid "The Chat and Work switch is not shown here. It is above the message field in a new ChatGPT chat"
+msgstr "Перемикач режимів «Чат» і «Робота» тут не показано. Він розташований над полем повідомлення в новому чаті ChatGPT"
+
+#: appModules/chatgpt.py:677
+msgid "The chat title is unavailable"
+msgstr "Назва чату недоступна"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:4585
+#: globalPlugins/codexStatusAnnouncer/__init__.py:7027
+msgid "The chat-history mode changed. Open chat history again"
+msgstr "Режим історії чатів змінився. Відкрийте історію чатів знову"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2565
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3040
+msgid "The ChatGPT and Codex mode menu could not be opened"
+msgstr "Не вдалося відкрити меню вибору режиму ChatGPT і Codex"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2559
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3029
+msgid "The ChatGPT and Codex mode switch is not available in this view"
+msgstr "Перемикач режимів ChatGPT і Codex недоступний у цьому поданні"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3969
+msgid "The ChatGPT voice control could not be activated"
+msgstr "Не вдалося активувати елемент керування голосовим режимом ChatGPT"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:518
+msgid "The Codex usage dashboard could not be opened"
+msgstr "Не вдалося відкрити панель використання Codex"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:922
+msgid "The complete release history could not be opened"
+msgstr "Не вдалося відкрити повну історію випусків"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2822
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2889
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2988
+msgid "The message attachments could not be read"
+msgstr "Не вдалося прочитати вкладення повідомлення"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:506
+msgid "The sanitized support report could not be saved"
+msgstr "Не вдалося зберегти звіт для служби підтримки без конфіденційних даних"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:4599
+#: globalPlugins/codexStatusAnnouncer/__init__.py:4614
+msgid "The selected archived {agent} chat could not be opened"
+msgstr "Не вдалося відкрити вибраний архівований чат {agent}"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:4029
+#: globalPlugins/codexStatusAnnouncer/__init__.py:4037
+msgid "The selected chat action could not be completed"
+msgstr "Не вдалося виконати вибрану дію з чатом"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:4629
+msgid "The selected {agent} chat could not be opened"
+msgstr "Не вдалося відкрити вибраний чат {agent}"
+
+#: appModules/chatgpt.py:593 appModules/chatgpt.py:698
+msgid "The sidebar is unavailable"
+msgstr "Бічна панель недоступна"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:113
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2122
+#: globalPlugins/codexStatusAnnouncer/__init__.py:678
+msgid "Thinking"
+msgstr "Обмірковування"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:597
+msgid "thinking"
+msgstr "обмірковує"
+
+#: appModules/chatgpt.py:858
+msgid "Toggle Codex privacy redaction"
+msgstr "Перемкнути приховування конфіденційних даних Codex"
+
+#: appModules/chatgpt.py:834
+msgid "Toggle Minimal and Full Codex announcements"
+msgstr "Перемкнути мінімальний і повний режими оголошень Codex"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:628
+msgid "Tones — musical earcons"
+msgstr "Тони — музичні звукові сигнали"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:119
+msgid "Tool"
+msgstr "Інструмент"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:2193
+msgid "Tool operation"
+msgstr "Операція інструмента"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:684
+msgid "Tool use"
+msgstr "Використання інструментів"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3000
+msgid "Tools: {tools}"
+msgstr "Інструменти: {tools}"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:494
+#: globalPlugins/codexStatusAnnouncer/core.py:509
+msgid "try again {when}"
+msgstr "повторити спробу {when}"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:4078
+msgid "Unarchive confirmation opened; move to the Unarchive and open button"
+msgstr "Відкрито підтвердження розархівування; перейдіть до кнопки «Розархівувати й відкрити»"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3962
+msgid "Unmuting microphone"
+msgstr "Увімкнення мікрофона"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:475
+msgid "upgrade to Pro"
+msgstr "перейти на Pro"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:477
+msgid "upgrade your plan"
+msgstr "підвищити рівень підписки"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:511
+msgid "Usage limit reached"
+msgstr "Досягнуто ліміту використання"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:737
+msgid "Use ChatGPT's embedded browser like any other web page in NVDA. Enter or Space activates the current control. Tab and Shift+Tab move between controls. NVDA browse-mode commands work normally."
+msgstr "Користуйтеся вбудованим браузером ChatGPT так само, як будь-якою іншою вебсторінкою в NVDA. Enter або Пробіл активує поточний елемент керування. Tab і Shift+Tab переміщують фокус між елементами керування. Команди режиму огляду NVDA працюють як зазвичай."
+
+#: globalPlugins/codexStatusAnnouncer/core.py:2194
+msgid "User input required"
+msgstr "Потрібне введення даних користувачем"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:119
+msgid "Using tool"
+msgstr "Використання інструмента"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:596
+msgid "using tools"
+msgstr "використовує інструменти"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:89
+msgid ""
+"Version 2026.3.0\n"
+"\n"
+"What's new:\n"
+"• Working sounds and progress updates follow ChatGPT's own task timer. A new command, Read the native task timer, can be assigned in Input Gestures.\n"
+"• NVDA announces the chat title once when you switch chats, and NVDA+Shift+C repeats it.\n"
+"• Control+1 through Control+0 read the messages of the conversation you are in, in any ChatGPT interface language.\n"
+"• New commands, assignable in Input Gestures, move to the first project or recent chat in the sidebar, or archive the focused sidebar chat. NVDA also says when the sidebar is shown or hidden.\n"
+"• German, Spanish, and Brazilian Portuguese translations."
+msgstr ""
+"Версія 2026.3.0\n"
+"\n"
+"Що нового:\n"
+"• Звуки роботи й повідомлення про її перебіг синхронізовано з власним таймером завдання ChatGPT. У діалозі «Жести вводу» можна призначити нову команду «Прочитати вбудований таймер завдання».\n"
+"• NVDA оголошує назву чату один раз під час перемикання між чатами. NVDA+Shift+C повторює її.\n"
+"• Control+1 — Control+0 читають повідомлення поточної розмови незалежно від мови інтерфейсу ChatGPT.\n"
+"• Нові команди, які можна призначити в діалозі «Жести вводу», дають змогу перейти до першого проєкту або нещодавнього чату на бічній панелі чи архівувати чат у фокусі на ній. NVDA також оголошує показ і приховування бічної панелі.\n"
+"• Переклади німецькою, іспанською й бразильською португальською мовами."
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2354
+msgid ""
+"Version: {version}\n"
+"ChatGPT app: {appVersion}\n"
+"ChatGPT compatibility check: {compatibility}\n"
+"Verbosity: {verbosity}\n"
+"Full speech profile: {profile}\n"
+"Minimal speech profile: {minimalProfile}\n"
+"Braille detail: {brailleDetail}\n"
+"Sound style: {style}\n"
+"Click volume: {volume}\n"
+"Monitoring attached: {attached}\n"
+"Background state: {state}\n"
+"Paused: {paused}\n"
+"Active category: {category}\n"
+"Last state reason: {reason}\n"
+"Last submission signal: {signal}\n"
+"Codex document switches: {switches}\n"
+"Full buffer inspections: {inspections}\n"
+"Lightweight ticks without inspection: {skipped}\n"
+"Conversation scan timing: {scanTiming}\n"
+"Background mode-probe timing: {modeTiming}\n"
+"Prompt typing protection: {typingProtection}\n"
+"Preserved Braille compositions: {braillePreserved}\n"
+"Suppressed disruptive conversation updates: {conversationUpdates}\n"
+"Last inspection error: {error}\n"
+"Embedded browser focus detected: {browserFocused}\n"
+"Native browser interaction: yes\n"
+"Embedded browser loading announcements: {browserProgress}\n"
+"Speech history entries: {speechHistory}\n"
+"Braille history entries: {brailleHistory}\n"
+"Recent chats cached: {recent}\n"
+"Archived chats cached: {archived}\n"
+"Configuration repairs this session: {repairs}\n"
+"Supported applications: {apps}\n"
+"Speech: {speech}\n"
+"Braille: {braille}\n"
+"Stable conversation reading: {protectBraille}\n"
+"Urgent speech interruption: {interrupt}\n"
+"Progress sounds: {sounds}\n"
+"Category output routing:\n"
+"{routing}"
+msgstr ""
+"Версія: {version}\n"
+"Програма ChatGPT: {appVersion}\n"
+"Перевірка сумісності ChatGPT: {compatibility}\n"
+"Деталізація: {verbosity}\n"
+"Профіль повного мовлення: {profile}\n"
+"Профіль мінімального мовлення: {minimalProfile}\n"
+"Деталізація брайля: {brailleDetail}\n"
+"Стиль звуків: {style}\n"
+"Гучність клацань: {volume}\n"
+"Підключено відстеження: {attached}\n"
+"Стан фонової роботи: {state}\n"
+"Призупинено: {paused}\n"
+"Активна категорія: {category}\n"
+"Причина останньої зміни стану: {reason}\n"
+"Останній сигнал надсилання запиту: {signal}\n"
+"Перемикання документів Codex: {switches}\n"
+"Повні перевірки буфера: {inspections}\n"
+"Спрощені цикли без перевірки: {skipped}\n"
+"Час сканування розмови: {scanTiming}\n"
+"Час фонової перевірки режиму: {modeTiming}\n"
+"Захист введення запиту: {typingProtection}\n"
+"Збережені послідовності брайлівського введення: {braillePreserved}\n"
+"Пригнічені оновлення розмови, що заважають читанню: {conversationUpdates}\n"
+"Остання помилка перевірки: {error}\n"
+"Виявлено фокус у вбудованому браузері: {browserFocused}\n"
+"Нативна взаємодія з браузером: так\n"
+"Оголошення завантаження у вбудованому браузері: {browserProgress}\n"
+"Записів в історії мовлення: {speechHistory}\n"
+"Записів в історії брайлівського виводу: {brailleHistory}\n"
+"Нещодавніх чатів у кеші: {recent}\n"
+"Архівованих чатів у кеші: {archived}\n"
+"Виправлень конфігурації за поточний сеанс: {repairs}\n"
+"Підтримувані програми: {apps}\n"
+"Мовлення: {speech}\n"
+"Брайль: {braille}\n"
+"Стабільне читання розмови: {protectBraille}\n"
+"Переривання мовлення терміновими оголошеннями: {interrupt}\n"
+"Звуки перебігу роботи: {sounds}\n"
+"Канали виводу за категоріями:\n"
+"{routing}"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:770
+msgid "View complete release &history…"
+msgstr "Переглянути повну історію випусків (&H)…"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:768
+msgid "View current release &notes…"
+msgstr "Перегл&янути примітки до поточного випуску…"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3955
+msgid "Voice mode control is not available in this ChatGPT view"
+msgstr "Керування голосовим режимом недоступне в цьому поданні ChatGPT"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3923
+msgid "Voice mode ended"
+msgstr "Голосовий режим завершено"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3922
+msgid "Voice mode started"
+msgstr "Голосовий режим запущено"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3941
+msgid "Voice mode state could not be confirmed"
+msgstr "Не вдалося підтвердити стан голосового режиму"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:126
+msgid "Waiting"
+msgstr "Очікування"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:2194
+msgid "Waiting for command"
+msgstr "Очікування команди"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:2195
+msgid "Waiting for tool"
+msgstr "Очікування інструмента"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:758
+msgid "Warning: NVDA debug logging records spoken Full-mode text, including commands, even when add-on diagnostics are sanitized."
+msgstr "Попередження: журнал NVDA з рівнем налагодження записує текст, промовлений у повному режимі, зокрема команди, навіть якщо конфіденційні дані вилучаються з діагностики доповнення."
+
+#: globalPlugins/codexStatusAnnouncer/core.py:2195
+msgid "Web search"
+msgstr "Пошук в інтернеті"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:2195
+msgid "Web search finished"
+msgstr "Пошук в інтернеті завершено"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:681
+msgid "Web searches"
+msgstr "Пошук в інтернеті"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:714
+msgid "Wording and Preview"
+msgstr "Формулювання й попередній перегляд"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:2196
+msgid "Work"
+msgstr "Робота"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:114
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2190
+msgid "Working"
+msgstr "Робота триває"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:598
+msgid "working"
+msgstr "працює"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:679
+msgid "Working and analysis"
+msgstr "Робота й аналіз"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:641
+msgid "Working sound &interval (milliseconds):"
+msgstr "&Інтервал звуків роботи (мілісекунди):"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:597
+msgid "working with files"
+msgstr "працює з файлами"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:2196
+msgid "Writing"
+msgstr "Запис"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:2196
+msgid "Writing finished"
+msgstr "Запис завершено"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6919
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6920
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6921
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6927
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6930
+msgid "yes"
+msgstr "так"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2288
+#: globalPlugins/codexStatusAnnouncer/messageListDialog.py:62
+msgid "You"
+msgstr "Ви"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:4017
+msgid "{action} requested"
+msgstr "Запитано дію: {action}"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6726
+msgid "{activity} still running"
+msgstr "{activity} ще триває"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6721
+msgid "{activity} still running, {duration}"
+msgstr "{activity} ще триває, {duration}"
+
+#: globalPlugins/codexStatusAnnouncer/chatHistoryDialog.py:15
+msgid "{agent} chat history"
+msgstr "Історія чатів {agent}"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:7034
+msgid "{agent} chat history is refreshing"
+msgstr "Історія чатів {agent} оновлюється"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:593
+msgid "{agent} is idle"
+msgstr "{agent} неактивний"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:606
+msgid "{agent} is still {activity}"
+msgstr "{agent} досі {activity}"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:603
+msgid "{agent} is still {activity}, {duration}"
+msgstr "{agent} досі {activity}, {duration}"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:1998
+msgid "{count} conversation messages loaded"
+msgstr "Завантажено повідомлень розмови: {count}"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:573
+msgid "{count} hour"
+msgstr "{count} год"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:573
+msgid "{count} hours"
+msgstr "{count} год"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:576
+msgid "{count} minute"
+msgstr "{count} хв"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:576
+msgid "{count} minutes"
+msgstr "{count} хв"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:579
+msgid "{count} second"
+msgstr "{count} с"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:2244
+#: globalPlugins/codexStatusAnnouncer/core.py:2290
+#: globalPlugins/codexStatusAnnouncer/core.py:579
+msgid "{count} seconds"
+msgstr "{count} с"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:516
+msgid "{first} or {last}"
+msgstr "{first} або {last}"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:518
+msgid "{first}, {middle}, or {last}"
+msgstr "{first}, {middle} або {last}"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:5870
+msgid "{item}, menu item"
+msgstr "{item}, елемент меню"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2981
+msgid "{label}, {position} of {count}"
+msgstr "{label}, {position} з {count}"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:783
+msgid "{label}: {state}; {output}"
+msgstr "{label}: {state}; {output}"
+
+#: globalPlugins/codexStatusAnnouncer/core.py:524
+msgid "{message}. Check ChatGPT usage settings for reset details."
+msgstr "{message}. Перегляньте налаштування використання ChatGPT, щоб дізнатися подробиці про поновлення ліміту."
+
+#: globalPlugins/codexStatusAnnouncer/core.py:521
+msgid "{message}. You can {actions}."
+msgstr "{message}. Ви можете {actions}."
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2576
+msgid "{mode} mode. Mode selector open. Use Up or Down Arrow and Enter to choose a mode."
+msgstr "Режим: {mode}. Меню вибору режиму відкрито. Виберіть режим стрілками вгору або вниз і натисніть Enter."
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3013
+msgid "{mode} selected"
+msgstr "Вибрано режим: {mode}"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3010
+msgid "{mode} selected. Press twice quickly to switch to {other}"
+msgstr "Вибрано режим: {mode}. Натисніть двічі швидко, щоб перемкнутися на {other}"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:1513
+msgid "{native} {help}"
+msgstr "{native} {help}"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:5499
+msgid "{option} added"
+msgstr "Додано: {option}"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:5501
+msgid "{option} chosen"
+msgstr "Вибрано: {option}"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:5411
+#: globalPlugins/codexStatusAnnouncer/__init__.py:5421
+#: globalPlugins/codexStatusAnnouncer/__init__.py:5449
+#: globalPlugins/codexStatusAnnouncer/__init__.py:5461
+#: globalPlugins/codexStatusAnnouncer/__init__.py:5470
+#: globalPlugins/codexStatusAnnouncer/__init__.py:5504
+msgid "{option} could not be chosen. Open Add files and more again"
+msgstr "Не вдалося вибрати {option}. Відкрийте меню «Додати файли та інше» знову"
+
+#: globalPlugins/codexStatusAnnouncer/chatHistoryDialog.py:96
+msgid "{recent} recent results; {archived} archived results"
+msgstr "Нещодавні результати: {recent}; архівовані: {archived}"
+
+#: globalPlugins/codexStatusAnnouncer/messageListDialog.py:71
+msgid "{shown} of {total} cached messages shown; older messages remain in ChatGPT's conversation view"
+msgstr "Показано {shown} з {total} повідомлень у кеші; давніші повідомлення залишаються в поданні розмови ChatGPT"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2289
+msgid "{speaker}: {text}"
+msgstr "{speaker}: {text}"
