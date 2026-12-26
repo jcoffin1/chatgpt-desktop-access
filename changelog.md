@@ -4,6 +4,44 @@ All notable changes to ChatGPT Desktop Access for NVDA, formerly Codex Access
 Toolkit and Codex Status Announcer, are recorded here. The active release line
 follows stable NVDA.
 
+## 2026.3.1
+
+- The Working sound plays again while ChatGPT runs a command. Since
+  pull request 6 it followed only ChatGPT's own "Working for" timer, but
+  ChatGPT 26.1218 shows just "Running command" and a Stop button while a
+  command runs, so a 40-second command played no Working sound at all. The
+  add-on now plays it for such turns while the Stop button is visible, so it
+  ends with the turn. Verified live on 26 December 2026: a 30-second command
+  played the Working sound every 1.5 seconds and stopped when it finished.
+- Control+1 through Control+0 read emails that ChatGPT drafts. ChatGPT 26.1212
+  shows a drafted email inside the response, with its own Subject and body
+  fields; the add-on skipped both and read only the "Open email in app"
+  button. The body uses the same editor as the message field, so the add-on
+  now tells them apart by the editor's web classes.
+- ChatGPT 26.1212 dates each message, such as "Dec 8, 6:22 PM". The date was
+  read as part of the message and joined to its last word, as in
+  "ThanDec 8, 6:22 PM". Dates are now left out, and separate paragraphs of a
+  message are read with a space between them.
+- The Read aloud button that ChatGPT 26.1212 shows under every response read
+  as a finished "Read" step, so the add-on always found activity. That kept
+  it polling at its active rate and stopped the Working sound from ending
+  after a short turn. Read aloud, Stop reading, Feedback and similar response
+  buttons are now ignored.
+- Archiving a sidebar chat no longer logs an error every half second when
+  ChatGPT replaces the chat list while the add-on is confirming the archive.
+- The compatibility check after a ChatGPT update no longer mistakes a drafted
+  email's body for the message field.
+- Tested with NVDA 2026.3.2.
+
+### What to test
+
+- Ask ChatGPT to draft an email, then press Control+1. NVDA should read the
+  subject and the whole email. Press Control+2 and check that no date is
+  read at the end of your message.
+- After a short reply, check that the Working sound stops.
+- Archive a throwaway chat with the archive command and check that focus moves
+  to the next chat.
+
 ## 2026.3.0
 
 - Added Spanish and French user guides, translated by hand. NVDA's **Add-on

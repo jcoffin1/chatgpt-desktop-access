@@ -75,6 +75,10 @@ ATTACHMENT_POPUP_HIGHLIGHT_CLASS = "bg-primary-ghost-hover"
 # Attached files above the message field, and tool chips such as Web search inside it.
 COMPOSER_FILE_CLASS = "composer-attachment-surface"
 COMPOSER_TOOL_ICON_CLASS = "_IconContainer"
+# Buttons under each ChatGPT response, lowercased. None of them is activity.
+RESPONSE_ACTION_BUTTON_LABELS = frozenset((
+	"read aloud", "stop reading", "feedback", "good response", "bad response", "more actions",
+))
 
 
 def mergeSupportedAppNames(value, requiredNames=("chatgpt", "codex")):
@@ -721,6 +725,13 @@ def isChatMessageTrailingUiText(text):
 		return False
 	if re.fullmatch(r"(?:(?:today|yesterday)\s+)?\d{1,2}:\d{2}(?:\s*[ap]m)?", text):
 		return True
+	# ChatGPT 26.1212 dates each turn, as "Dec 8, 6:22 PM" or "Tue, Dec 8 at 6:22 PM".
+	if re.fullmatch(
+		r"(?:[^\W\d]{2,9}\.?,?\s+)?(?:[^\W\d]{3,9}\.?\s+\d{1,2}|\d{1,2}\.?\s+[^\W\d]{3,9}\.?)"
+		r"(?:,?\s+\d{4})?(?:,|\s+at|\s+à)?\s+\d{1,2}:\d{2}(?:\s*[ap]\.?m\.?)?",
+		text,
+	):
+		return True
 	if re.fullmatch(r"(?:working|worked|thinking)\s+for\s+\d+(?:\s*[hms]|\s*(?:hours?|minutes?|seconds?))(?:\s+\d+(?:\s*[hms]|\s*(?:hours?|minutes?|seconds?)))*", text):
 		return True
 	if re.fullmatch(r"edited\s+\d+\s+files?", text):
@@ -791,6 +802,10 @@ class ChatMessageAccumulator:
 			else:
 				self._interfaceCandidate = None
 				self._parts.append(rawValue)
+		elif kind == "break":
+			# Separate blocks such as paragraphs, which carry no space between them.
+			if self._parts and not self._parts[-1][-1:].isspace():
+				self._parts.append(" ")
 		elif kind == "end":
 			self._finish()
 			self._currentSpeaker = ""
@@ -800,14 +815,29 @@ class ChatMessageAccumulator:
 		return tuple(self._messages)
 
 
+def isChatGPTComposerEditorClass(classes):
+	"""True for a ChatGPT message field's editor, by its web classes.
+
+	The message field carries only ProseMirror's own classes, such as
+	``ProseMirror ProseMirror-focused``. An email ChatGPT drafts uses the same
+	editor with page styling classes, such as ``ProseMirror leading-relaxed``,
+	and is part of the response rather than a message field.
+	"""
+	tokens = str(classes or "").split()
+	return CHATGPT_PROMPT_EDITOR_CLASS in tokens and all(
+		token.startswith(CHATGPT_PROMPT_EDITOR_CLASS) for token in tokens
+	)
+
+
 class ChatMessageFieldCollector:
 	"""Convert virtual-buffer fields into tokens from the active branch before its prompt."""
 
 	def __init__(
 		self, interactiveRoles, editableRole, promptLabelPredicate, invisibleStates=(), stopAtPrompt=True,
-		*, headingRole=None, focusableState=None, promptIdentifier=None,
+		*, headingRole=None, focusableState=None, promptIdentifier=None, blockRoles=(),
 	):
 		self._interactiveRoles = frozenset(interactiveRoles or ())
+		self._blockRoles = frozenset(blockRoles or ())
 		self._editableRole = editableRole
 		self._promptLabelPredicate = promptLabelPredicate
 		self._invisibleStates = frozenset(invisibleStates or ())
@@ -816,6 +846,8 @@ class ChatMessageFieldCollector:
 		self._focusableState = focusableState
 		self._promptIdentifier = tuple(map(str, promptIdentifier)) if promptIdentifier else None
 		self._ignoredDepth = 0
+		# One entry per open, unskipped control: True where it is a block.
+		self._openBlocks = []
 		self.promptReached = False
 		self.done = False
 
@@ -867,19 +899,44 @@ class ChatMessageFieldCollector:
 				self.promptReached = True
 				if self._stopAtPrompt:
 					self.done = True
+				self._openBlocks.append(False)
 				return (("end", ""),)
 			tokens = []
 			speaker = chatMessageSpeaker(name)
 			if speaker:
 				tokens.append(("speaker", speaker))
-			if role in self._interactiveRoles:
-				self._ignoredDepth = 1
-				if role == self._editableRole:
+			composer = role == self._editableRole and isChatGPTComposerEditorClass(
+				field.get(ATTACHMENT_POPUP_CLASS_KEY, "")
+			)
+			if role == self._editableRole and not composer:
+				# Another edit field inside a turn, such as the Subject and body of an
+				# email ChatGPT drafted, is part of the response.
+				tokens.append(("break", ""))
+			elif role in self._interactiveRoles:
+				# A message field of another conversation, such as a side chat in a
+				# language whose label is unknown, ends the turn without its draft.
+				if composer:
 					tokens.append(("end", ""))
+				self._ignoredDepth = 1
+			elif self._isBlock(role, field):
+				tokens.append(("break", ""))
+			self._openBlocks.append((role == self._editableRole and not composer) or (
+				role not in self._interactiveRoles and self._isBlock(role, field)
+			))
 			return tuple(tokens)
-		if command == "controlEnd" and self._ignoredDepth:
-			self._ignoredDepth -= 1
+		if command == "controlEnd":
+			if self._ignoredDepth:
+				self._ignoredDepth -= 1
+				return ()
+			if self._openBlocks and self._openBlocks.pop():
+				return (("break", ""),)
 		return ()
+
+	def _isBlock(self, role, field):
+		display = str(field.get("IAccessible2::attribute_display", "") or "").casefold()
+		if display:
+			return not display.startswith("inline")
+		return role in self._blockRoles
 
 
 def mergeConversationTail(existing, tail):
@@ -1204,6 +1261,7 @@ def isKnownNonStatusButton(label):
 			"fork chat from here", "scroll to bottom", "add files and more", "dictate", "send",
 			"review", "review changed files", "undo", "open chat", "edit message",
 		)
+		or text in RESPONSE_ACTION_BUTTON_LABELS
 		or re.fullmatch(r"worked for (?:\d+h )?(?:\d+m )?\d+s", text) is not None
 		or text.startswith("download codex status announcer ")
 		or re.fullmatch(r"show \d+ more files?", text) is not None
@@ -2095,6 +2153,10 @@ def statusDetails(label):
 	text = " ".join(str(label or "").split())
 	lower = text.lower()
 	if not lower:
+		return "", ""
+	# ChatGPT 26.1212 shows these buttons under every response. "Read aloud"
+	# reads like Codex's completed "Read <file>" step but is never activity.
+	if lower in RESPONSE_ACTION_BUTTON_LABELS:
 		return "", ""
 	if lower.startswith(("permission required", "approval required", "waiting for approval", "needs your approval", "requires permission")):
 		return "attention", "Permission required"

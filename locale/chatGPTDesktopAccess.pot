@@ -1,24 +1,24 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: ChatGPT Desktop Access 2026.3.0\n"
+"Project-Id-Version: ChatGPT Desktop Access 2026.3.1\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "MIME-Version: 1.0\n"
 "Generated-By: tools/extract_messages.py\n"
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6529
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6539
 msgid " Complete command available with Copy latest full Codex progress."
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:645
+#: globalPlugins/codexStatusAnnouncer/__init__.py:644
 msgid "&Delay before repeating Working sounds (milliseconds):"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:703
+#: globalPlugins/codexStatusAnnouncer/__init__.py:702
 msgid "&Enable this activity category"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:774
+#: globalPlugins/codexStatusAnnouncer/__init__.py:773
 msgid "&Export add-on settings…"
 msgstr ""
 
@@ -26,11 +26,11 @@ msgstr ""
 msgid "&Filter options:"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:776
+#: globalPlugins/codexStatusAnnouncer/__init__.py:775
 msgid "&Import add-on settings…"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:766
+#: globalPlugins/codexStatusAnnouncer/__init__.py:765
 msgid "&Open usage and credits"
 msgstr ""
 
@@ -38,7 +38,7 @@ msgstr ""
 msgid "&Options:"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:545
+#: globalPlugins/codexStatusAnnouncer/__init__.py:544
 msgid "&Redact likely secrets and personal path names in Full mode"
 msgstr ""
 
@@ -50,31 +50,31 @@ msgstr ""
 msgid "&Refresh messages"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:618
+#: globalPlugins/codexStatusAnnouncer/__init__.py:617
 msgid "&Reset speech profile settings"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:726
+#: globalPlugins/codexStatusAnnouncer/__init__.py:725
 msgid "&Restore built-in announcement"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:568
+#: globalPlugins/codexStatusAnnouncer/__init__.py:567
 msgid "Active speech &detail:"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:699
+#: globalPlugins/codexStatusAnnouncer/__init__.py:698
 msgid "Activity &category:"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:127 globalPlugins/codexStatusAnnouncer/__init__.py:4868
+#: globalPlugins/codexStatusAnnouncer/__init__.py:126 globalPlugins/codexStatusAnnouncer/__init__.py:4878
 msgid "Activity monitoring active"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:128
+#: globalPlugins/codexStatusAnnouncer/__init__.py:127
 msgid "Activity monitoring inactive"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:661
+#: globalPlugins/codexStatusAnnouncer/__init__.py:660
 msgid "Activity Output"
 msgstr ""
 
@@ -82,31 +82,31 @@ msgstr ""
 msgid "Add files and more"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:745
+#: globalPlugins/codexStatusAnnouncer/__init__.py:744
 msgid "Advanced"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:696
+#: globalPlugins/codexStatusAnnouncer/__init__.py:695
 msgid "all enabled channels"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:706
+#: globalPlugins/codexStatusAnnouncer/__init__.py:705
 msgid "All enabled channels"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:615
+#: globalPlugins/codexStatusAnnouncer/__init__.py:614
 msgid "Allow &urgent permission and failure announcements to interrupt current speech"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:2185
+#: globalPlugins/codexStatusAnnouncer/core.py:2247
 msgid "Analyzing"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:674
+#: globalPlugins/codexStatusAnnouncer/__init__.py:673
 msgid "Announce a recurring background progress &pulse"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:556
+#: globalPlugins/codexStatusAnnouncer/__init__.py:555
 msgid "Announce the \"/\" and \"@\" suggestion &menus in the message field"
 msgstr ""
 
@@ -114,15 +114,15 @@ msgstr ""
 msgid "Announce the current chat title"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:741
+#: globalPlugins/codexStatusAnnouncer/__init__.py:740
 msgid "Announce when embedded browser pages start and finish &loading"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:723
+#: globalPlugins/codexStatusAnnouncer/__init__.py:722
 msgid "Announcement &text (blank uses built-in):"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:2185
+#: globalPlugins/codexStatusAnnouncer/core.py:2247
 msgid "Applying changes"
 msgstr ""
 
@@ -134,7 +134,7 @@ msgstr ""
 msgid "Archive the focused sidebar chat and move to the next chat"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6924
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6965
 msgid "Archived chats cached: {count}"
 msgstr ""
 
@@ -146,11 +146,11 @@ msgstr ""
 msgid "Archived chats:"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:286 globalPlugins/codexStatusAnnouncer/core.py:297
+#: globalPlugins/codexStatusAnnouncer/core.py:290 globalPlugins/codexStatusAnnouncer/core.py:301
 msgid "Archived task {threadId}"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:2997
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3007
 msgid "Attached: {files}"
 msgstr ""
 
@@ -158,87 +158,87 @@ msgstr ""
 msgid "Attachment menu diagnostics captured. Save a support report to share them."
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:2392
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2402
 msgid "Attachment menu diagnostics:"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:728
+#: globalPlugins/codexStatusAnnouncer/__init__.py:727
 msgid "Available placeholders: {message}, {activity}, {seconds}, and {duration}."
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:666
+#: globalPlugins/codexStatusAnnouncer/__init__.py:665
 msgid "Background progress &interval (seconds):"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:121
+#: globalPlugins/codexStatusAnnouncer/__init__.py:120
 msgid "Background progress one"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:122
+#: globalPlugins/codexStatusAnnouncer/__init__.py:121
 msgid "Background progress two"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:794 globalPlugins/codexStatusAnnouncer/__init__.py:796
+#: globalPlugins/codexStatusAnnouncer/__init__.py:793 globalPlugins/codexStatusAnnouncer/__init__.py:795
 msgid "Balanced"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:586
+#: globalPlugins/codexStatusAnnouncer/__init__.py:585
 msgid "Balanced — concise activity changes and results"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:601
+#: globalPlugins/codexStatusAnnouncer/__init__.py:600
 msgid "Braille detail (&B), independent of speech:"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6921
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6962
 msgid "Braille enabled: {value}"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6869
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6910
 msgid "Braille history"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:696
+#: globalPlugins/codexStatusAnnouncer/__init__.py:695
 msgid "braille only"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:706
+#: globalPlugins/codexStatusAnnouncer/__init__.py:705
 msgid "Braille only"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:736
+#: globalPlugins/codexStatusAnnouncer/__init__.py:735
 msgid "Browser Access"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:118
+#: globalPlugins/codexStatusAnnouncer/__init__.py:117
 msgid "Build and test"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:2185
+#: globalPlugins/codexStatusAnnouncer/core.py:2247
 msgid "Build failed"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:683
+#: globalPlugins/codexStatusAnnouncer/__init__.py:682
 msgid "Builds, compilation, and tests"
 msgstr ""
 
-#: appModules/chatgpt.py:874
+#: appModules/chatgpt.py:880
 msgid "Capture diagnostics for the open Add files and more menu"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:2186
+#: globalPlugins/codexStatusAnnouncer/core.py:2248
 msgid "Changes finished"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:4018
+#: globalPlugins/codexStatusAnnouncer/__init__.py:4028
 msgid "Chat action"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:4005
+#: globalPlugins/codexStatusAnnouncer/__init__.py:4015
 msgid "Chat action cancelled because the ChatGPT view changed or closed"
 msgstr ""
 
-#: appModules/chatgpt.py:752
+#: appModules/chatgpt.py:754 appModules/chatgpt.py:758
 msgid "Chat archived. Could not restore focus in the list"
 msgstr ""
 
@@ -246,43 +246,43 @@ msgstr ""
 msgid "Chat archived. No other chats in this list"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6995
+#: globalPlugins/codexStatusAnnouncer/__init__.py:7036
 msgid "Chat history could not be loaded from this view"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:7082
+#: globalPlugins/codexStatusAnnouncer/__init__.py:7123
 msgid "Chat history could not be opened"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6965
+#: globalPlugins/codexStatusAnnouncer/__init__.py:7006
 msgid "Chat history is already opening"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6961
+#: globalPlugins/codexStatusAnnouncer/__init__.py:7002
 msgid "Chat history is not available in the current view"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:2288 globalPlugins/codexStatusAnnouncer/__init__.py:2574 globalPlugins/codexStatusAnnouncer/__init__.py:3623 globalPlugins/codexStatusAnnouncer/__init__.py:3641 globalPlugins/codexStatusAnnouncer/__init__.py:4583 globalPlugins/codexStatusAnnouncer/__init__.py:6840 globalPlugins/codexStatusAnnouncer/__init__.py:7025 globalPlugins/codexStatusAnnouncer/messageListDialog.py:62
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2298 globalPlugins/codexStatusAnnouncer/__init__.py:2584 globalPlugins/codexStatusAnnouncer/__init__.py:3633 globalPlugins/codexStatusAnnouncer/__init__.py:3651 globalPlugins/codexStatusAnnouncer/__init__.py:4593 globalPlugins/codexStatusAnnouncer/__init__.py:6881 globalPlugins/codexStatusAnnouncer/__init__.py:7066 globalPlugins/codexStatusAnnouncer/messageListDialog.py:62
 msgid "ChatGPT"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:5382
+#: globalPlugins/codexStatusAnnouncer/__init__.py:5392
 msgid "ChatGPT closed or changed; nothing was chosen"
 msgstr ""
 
-#: appModules/chatgpt.py:400 globalPlugins/codexStatusAnnouncer/__init__.py:522
+#: appModules/chatgpt.py:400 globalPlugins/codexStatusAnnouncer/__init__.py:521
 msgid "ChatGPT Desktop Access"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6870
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6911
 msgid "ChatGPT Desktop Access announcement history"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6883
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6924
 msgid "ChatGPT Desktop Access diagnostics"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:930
+#: globalPlugins/codexStatusAnnouncer/__init__.py:929
 msgid "ChatGPT Desktop Access is not currently running"
 msgstr ""
 
@@ -290,71 +290,71 @@ msgstr ""
 msgid "ChatGPT Desktop Access is not ready"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:494
+#: globalPlugins/codexStatusAnnouncer/__init__.py:493
 msgid "ChatGPT Desktop Access sanitized support report\nGenerated: {generated}\nNVDA version: {nvdaVersion}\n\n{report}\n"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:950
+#: globalPlugins/codexStatusAnnouncer/__init__.py:949
 msgid "ChatGPT Desktop Access settings exported"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6934
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6975
 msgid "ChatGPT Desktop Access — compatibility self-test"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:925
+#: globalPlugins/codexStatusAnnouncer/__init__.py:924
 msgid "ChatGPT Desktop Access — complete release history"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:914
+#: globalPlugins/codexStatusAnnouncer/__init__.py:913
 msgid "ChatGPT Desktop Access — current release notes"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:1878
+#: globalPlugins/codexStatusAnnouncer/__init__.py:1879
 msgid "ChatGPT Desktop Access — what's new"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:2732
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2742
 msgid "ChatGPT Desktop Access: ChatGPT was updated, and some add-on features may not work until the add-on is updated. Details are in the support report."
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:5393
+#: globalPlugins/codexStatusAnnouncer/__init__.py:5403
 msgid "ChatGPT is not in the foreground; nothing was chosen"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:2186
+#: globalPlugins/codexStatusAnnouncer/core.py:2248
 msgid "Checking files"
 msgstr ""
 
-#: appModules/chatgpt.py:854
+#: appModules/chatgpt.py:860
 msgid "Clear Codex announcement history"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:632
+#: globalPlugins/codexStatusAnnouncer/__init__.py:631
 msgid "Click volume (&Z):"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:628
+#: globalPlugins/codexStatusAnnouncer/__init__.py:627
 msgid "Clicks — soft percussive earcons"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:2574 globalPlugins/codexStatusAnnouncer/__init__.py:3623 globalPlugins/codexStatusAnnouncer/__init__.py:3641 globalPlugins/codexStatusAnnouncer/__init__.py:4583 globalPlugins/codexStatusAnnouncer/__init__.py:6840 globalPlugins/codexStatusAnnouncer/__init__.py:7025
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2584 globalPlugins/codexStatusAnnouncer/__init__.py:3633 globalPlugins/codexStatusAnnouncer/__init__.py:3651 globalPlugins/codexStatusAnnouncer/__init__.py:4593 globalPlugins/codexStatusAnnouncer/__init__.py:6881 globalPlugins/codexStatusAnnouncer/__init__.py:7066
 msgid "Codex"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6875
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6916
 msgid "Codex announcement history cleared"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6859
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6900
 msgid "Codex announcements paused"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6859
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6900
 msgid "Codex announcements resumed"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6854
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6895
 msgid "Codex announcements: {mode}"
 msgstr ""
 
@@ -362,75 +362,75 @@ msgstr ""
 msgid "Codex archived chats could not be loaded from local session history."
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6919
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6960
 msgid "Codex monitoring attached: {value}"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6880
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6921
 msgid "Codex privacy redaction off"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6880
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6921
 msgid "Codex privacy redaction on"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:115
+#: globalPlugins/codexStatusAnnouncer/__init__.py:114
 msgid "Command"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:2187
+#: globalPlugins/codexStatusAnnouncer/core.py:2249
 msgid "Command and web search finished"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:124
+#: globalPlugins/codexStatusAnnouncer/__init__.py:123
 msgid "Command failed"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:123
+#: globalPlugins/codexStatusAnnouncer/__init__.py:122
 msgid "Command finished"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:122
+#: globalPlugins/codexStatusAnnouncer/__init__.py:121
 msgid "Command still running, 10 seconds"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:121
+#: globalPlugins/codexStatusAnnouncer/__init__.py:120
 msgid "Command still running, 5 seconds"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:680
+#: globalPlugins/codexStatusAnnouncer/__init__.py:679
 msgid "Commands"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:120
+#: globalPlugins/codexStatusAnnouncer/__init__.py:119
 msgid "Commentary"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:2187
+#: globalPlugins/codexStatusAnnouncer/core.py:2249
 msgid "Compilation finished"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:2188
+#: globalPlugins/codexStatusAnnouncer/core.py:2250
 msgid "Compiling"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:123
+#: globalPlugins/codexStatusAnnouncer/__init__.py:122
 msgid "Completion"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:685
+#: globalPlugins/codexStatusAnnouncer/__init__.py:684
 msgid "Completions and failures"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:602 globalPlugins/codexStatusAnnouncer/__init__.py:802
+#: globalPlugins/codexStatusAnnouncer/__init__.py:601 globalPlugins/codexStatusAnnouncer/__init__.py:801
 msgid "Concise"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:662
+#: globalPlugins/codexStatusAnnouncer/__init__.py:661
 msgid "Configure background timing, then choose each activity category to review its enabled state and output route."
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:2324
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2334
 msgid "Conversation message list is disabled in ChatGPT Desktop Access settings"
 msgstr ""
 
@@ -438,11 +438,11 @@ msgstr ""
 msgid "Conversation messages"
 msgstr ""
 
-#: appModules/chatgpt.py:878
+#: appModules/chatgpt.py:884
 msgid "Copy latest full Codex progress"
 msgstr ""
 
-#: appModules/chatgpt.py:866
+#: appModules/chatgpt.py:872
 msgid "Copy sanitized ChatGPT Desktop Access diagnostics"
 msgstr ""
 
@@ -450,7 +450,7 @@ msgstr ""
 msgid "Could not activate Archive chat"
 msgstr ""
 
-#: appModules/chatgpt.py:757
+#: appModules/chatgpt.py:763
 msgid "Could not confirm that the chat was archived"
 msgstr ""
 
@@ -462,211 +462,211 @@ msgstr ""
 msgid "Could not move focus in the sidebar"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6887 globalPlugins/codexStatusAnnouncer/__init__.py:6907
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6928 globalPlugins/codexStatusAnnouncer/__init__.py:6948
 msgid "Could not open the clipboard"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:799 globalPlugins/codexStatusAnnouncer/__init__.py:801
+#: globalPlugins/codexStatusAnnouncer/__init__.py:798 globalPlugins/codexStatusAnnouncer/__init__.py:800
 msgid "Developer"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:577
+#: globalPlugins/codexStatusAnnouncer/__init__.py:576
 msgid "Developer — complete normalized commands and progress"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:781
+#: globalPlugins/codexStatusAnnouncer/__init__.py:780
 msgid "disabled"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:2188
+#: globalPlugins/codexStatusAnnouncer/core.py:2250
 msgid "Editing"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:2188
+#: globalPlugins/codexStatusAnnouncer/core.py:2250
 msgid "Editing code"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:117
+#: globalPlugins/codexStatusAnnouncer/__init__.py:116
 msgid "Editing file"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6929
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6970
 msgid "Embedded browser focus detected: {value}"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6926
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6967
 msgid "Embedded browser loading announcements: {value}"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:543
+#: globalPlugins/codexStatusAnnouncer/__init__.py:542
 msgid "Enable &braille flash messages"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:542
+#: globalPlugins/codexStatusAnnouncer/__init__.py:541
 msgid "Enable &speech announcements"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:548
+#: globalPlugins/codexStatusAnnouncer/__init__.py:547
 msgid "Enable native conversation &message list"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:755
+#: globalPlugins/codexStatusAnnouncer/__init__.py:754
 msgid "Enable sanitized dia&gnostic logging"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:781
+#: globalPlugins/codexStatusAnnouncer/__init__.py:780
 msgid "enabled"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:3960
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3970
 msgid "Ending voice mode"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:593
+#: globalPlugins/codexStatusAnnouncer/__init__.py:592
 msgid "Enhanced — speak pipes and redirects naturally"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:794
+#: globalPlugins/codexStatusAnnouncer/__init__.py:793
 msgid "Essential"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:585
+#: globalPlugins/codexStatusAnnouncer/__init__.py:584
 msgid "Essential — thinking, attention, failures, and task completion"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:936
+#: globalPlugins/codexStatusAnnouncer/__init__.py:935
 msgid "Export ChatGPT Desktop Access settings"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:124
+#: globalPlugins/codexStatusAnnouncer/__init__.py:123
 msgid "Failure"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:117
+#: globalPlugins/codexStatusAnnouncer/__init__.py:116
 msgid "File"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:682
+#: globalPlugins/codexStatusAnnouncer/__init__.py:681
 msgid "File activity"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:2189
+#: globalPlugins/codexStatusAnnouncer/core.py:2251
 msgid "File edit finished"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:2189
+#: globalPlugins/codexStatusAnnouncer/core.py:2251
 msgid "File operations"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:2189
+#: globalPlugins/codexStatusAnnouncer/core.py:2251
 msgid "File updated"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:2190
+#: globalPlugins/codexStatusAnnouncer/core.py:2252
 msgid "Finished"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6853 globalPlugins/codexStatusAnnouncer/__init__.py:798 globalPlugins/codexStatusAnnouncer/__init__.py:802 globalPlugins/codexStatusAnnouncer/__init__.py:804
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6894 globalPlugins/codexStatusAnnouncer/__init__.py:797 globalPlugins/codexStatusAnnouncer/__init__.py:801 globalPlugins/codexStatusAnnouncer/__init__.py:803
 msgid "Full"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:592
+#: globalPlugins/codexStatusAnnouncer/__init__.py:591
 msgid "Full speech command &punctuation:"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:602
+#: globalPlugins/codexStatusAnnouncer/__init__.py:601
 msgid "Full — complete commands and progress"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:570
+#: globalPlugins/codexStatusAnnouncer/__init__.py:569
 msgid "Full — uses the Full speech profile below"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:536
+#: globalPlugins/codexStatusAnnouncer/__init__.py:535
 msgid "General"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:2190
+#: globalPlugins/codexStatusAnnouncer/core.py:2252
 msgid "Generating"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:2190
+#: globalPlugins/codexStatusAnnouncer/core.py:2252
 msgid "Generation finished"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6918
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6959
 msgid "Global plugin loaded: yes"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:120
+#: globalPlugins/codexStatusAnnouncer/__init__.py:119
 msgid "I am inspecting the current task."
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:747
+#: globalPlugins/codexStatusAnnouncer/__init__.py:746
 msgid "Idle compatibility &polling interval (milliseconds):"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:954
+#: globalPlugins/codexStatusAnnouncer/__init__.py:953
 msgid "Import ChatGPT Desktop Access settings"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:602 globalPlugins/codexStatusAnnouncer/__init__.py:794 globalPlugins/codexStatusAnnouncer/__init__.py:802
+#: globalPlugins/codexStatusAnnouncer/__init__.py:601 globalPlugins/codexStatusAnnouncer/__init__.py:793 globalPlugins/codexStatusAnnouncer/__init__.py:801
 msgid "Informative"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:587
+#: globalPlugins/codexStatusAnnouncer/__init__.py:586
 msgid "Informative — Balanced plus filenames, counts, and timing"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:938 globalPlugins/codexStatusAnnouncer/__init__.py:955
+#: globalPlugins/codexStatusAnnouncer/__init__.py:937 globalPlugins/codexStatusAnnouncer/__init__.py:954
 msgid "JSON files (*.json)|*.json"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:611
+#: globalPlugins/codexStatusAnnouncer/__init__.py:610
 msgid "Keep &conversation reading stable for speech and Braille during live updates"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6932
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6973
 msgid "Last inspection error: {value}"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6914
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6955
 msgid "Latest full Codex progress copied"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:593
+#: globalPlugins/codexStatusAnnouncer/__init__.py:592
 msgid "Literal — name command symbols"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:3653
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3663
 msgid "Loaded {count} currently available {agent} recent chats"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:3649
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3659
 msgid "Loaded {count} {agent} recent chats. More are available; open history again to continue loading"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:3633
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3643
 msgid "Loading additional {agent} recent chats"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:4462
+#: globalPlugins/codexStatusAnnouncer/__init__.py:4472
 msgid "Loading complete"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:4443
+#: globalPlugins/codexStatusAnnouncer/__init__.py:4453
 msgid "Loading page"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:633
+#: globalPlugins/codexStatusAnnouncer/__init__.py:632
 msgid "Loud"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:670
+#: globalPlugins/codexStatusAnnouncer/__init__.py:669
 msgid "Maximum background activity (&minutes):"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:597
+#: globalPlugins/codexStatusAnnouncer/__init__.py:596
 msgid "Maximum Full speech command &length:"
 msgstr ""
 
@@ -678,43 +678,43 @@ msgstr ""
 msgid "Messages, oldest to newest:"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:3953
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3963
 msgid "Microphone control is unavailable. Start voice mode first"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:3924
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3934
 msgid "Microphone muted"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:3939
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3949
 msgid "Microphone state could not be confirmed"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:3925
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3935
 msgid "Microphone unmuted"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6853 globalPlugins/codexStatusAnnouncer/__init__.py:793
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6894 globalPlugins/codexStatusAnnouncer/__init__.py:792
 msgid "Minimal"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:569
+#: globalPlugins/codexStatusAnnouncer/__init__.py:568
 msgid "Minimal — uses the Minimal speech profile below"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:127
+#: globalPlugins/codexStatusAnnouncer/__init__.py:126
 msgid "Monitoring active"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:128
+#: globalPlugins/codexStatusAnnouncer/__init__.py:127
 msgid "Monitoring inactive"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:3645
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3655
 msgid "More recent chats could not be loaded. Showing the {count} currently available {agent} chats"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:4591
+#: globalPlugins/codexStatusAnnouncer/__init__.py:4601
 msgid "More than one recent chat has this title. Choose one from the native Recents list"
 msgstr ""
 
@@ -722,15 +722,15 @@ msgstr ""
 msgid "Move to a chat in the sidebar to archive it"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:3024
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3034
 msgid "Move to ChatGPT before switching modes"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:2746 globalPlugins/codexStatusAnnouncer/__init__.py:2813
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2756 globalPlugins/codexStatusAnnouncer/__init__.py:2823
 msgid "Move to ChatGPT first"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:7074
+#: globalPlugins/codexStatusAnnouncer/__init__.py:7115
 msgid "Move to ChatGPT or Codex before opening chat history"
 msgstr ""
 
@@ -742,31 +742,31 @@ msgstr ""
 msgid "Move to the first project in the sidebar"
 msgstr ""
 
-#: appModules/chatgpt.py:807
+#: appModules/chatgpt.py:813
 msgid "Mute or unmute the ChatGPT microphone"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:3961
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3971
 msgid "Muting microphone"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6925
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6966
 msgid "Native embedded browser navigation: yes"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:4667
+#: globalPlugins/codexStatusAnnouncer/__init__.py:4677
 msgid "New chat opened"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6919 globalPlugins/codexStatusAnnouncer/__init__.py:6920 globalPlugins/codexStatusAnnouncer/__init__.py:6921 globalPlugins/codexStatusAnnouncer/__init__.py:6927 globalPlugins/codexStatusAnnouncer/__init__.py:6930
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6960 globalPlugins/codexStatusAnnouncer/__init__.py:6961 globalPlugins/codexStatusAnnouncer/__init__.py:6962 globalPlugins/codexStatusAnnouncer/__init__.py:6968 globalPlugins/codexStatusAnnouncer/__init__.py:6971
 msgid "no"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:2124
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2134
 msgid "No active task timer"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:1948 globalPlugins/codexStatusAnnouncer/__init__.py:6863
+#: globalPlugins/codexStatusAnnouncer/__init__.py:1949 globalPlugins/codexStatusAnnouncer/__init__.py:6904
 msgid "No activity announcement history is available"
 msgstr ""
 
@@ -778,11 +778,11 @@ msgstr ""
 msgid "No chats found in Recents"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6904
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6945
 msgid "No complete Codex progress message is available"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:550
+#: globalPlugins/codexStatusAnnouncer/__init__.py:549
 msgid "No keyboard shortcut is assigned by default. To open the list, assign Open the current conversation's messages in a native list in NVDA Input Gestures. The command works while ChatGPT is focused."
 msgstr ""
 
@@ -790,7 +790,7 @@ msgstr ""
 msgid "No matching {agent} chats"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:2990
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3000
 msgid "No message field with Add files and more is shown here"
 msgstr ""
 
@@ -798,47 +798,47 @@ msgstr ""
 msgid "No projects found in the sidebar"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:2282
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2292
 msgid "No recent chat messages are available"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:7041
+#: globalPlugins/codexStatusAnnouncer/__init__.py:7082
 msgid "No {agent} chats are cached yet. Wait a moment and try again"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:593 globalPlugins/codexStatusAnnouncer/__init__.py:633
+#: globalPlugins/codexStatusAnnouncer/__init__.py:592 globalPlugins/codexStatusAnnouncer/__init__.py:632
 msgid "Normal"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:2393
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2403
 msgid "not captured"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:2606
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2616
 msgid "not open"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:2992
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3002
 msgid "Nothing is attached to the message"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:696
+#: globalPlugins/codexStatusAnnouncer/__init__.py:695
 msgid "off"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:706
+#: globalPlugins/codexStatusAnnouncer/__init__.py:705
 msgid "Off"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:2285
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2295
 msgid "Only {count} recent chat messages are available"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:2330
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2340
 msgid "Open a ChatGPT or Codex conversation before viewing messages"
 msgstr ""
 
-#: appModules/chatgpt.py:825
+#: appModules/chatgpt.py:831
 msgid "Open and focus the ChatGPT and Codex mode selector"
 msgstr ""
 
@@ -850,63 +850,63 @@ msgstr ""
 msgid "Open ChatGPT and its Add files and more menu first"
 msgstr ""
 
-#: appModules/chatgpt.py:886
+#: appModules/chatgpt.py:892
 msgid "Open ChatGPT usage and credits"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:763
+#: globalPlugins/codexStatusAnnouncer/__init__.py:762
 msgid "Open help and account pages, save sanitized troubleshooting information, or transfer add-on settings."
 msgstr ""
 
-#: appModules/chatgpt.py:894
+#: appModules/chatgpt.py:900
 msgid "Open searchable and arrow-navigable ChatGPT or Codex chat history"
 msgstr ""
 
-#: appModules/chatgpt.py:799
+#: appModules/chatgpt.py:805
 msgid "Open the current conversation's messages in a native list"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6973
+#: globalPlugins/codexStatusAnnouncer/__init__.py:7014
 msgid "Opening chat history"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6937 globalPlugins/codexStatusAnnouncer/__init__.py:910
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6978 globalPlugins/codexStatusAnnouncer/__init__.py:909
 msgid "Opening ChatGPT usage and credits. No purchase will be made automatically."
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:1506
+#: globalPlugins/codexStatusAnnouncer/__init__.py:1505
 msgid "Opens attachment options. In Codex, Enter or Space can move to the native attachment menu when available."
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:1508
+#: globalPlugins/codexStatusAnnouncer/__init__.py:1507
 msgid "Opens permission choices. Press Enter or Space to open, then use arrow keys and Enter."
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:1507
+#: globalPlugins/codexStatusAnnouncer/__init__.py:1506
 msgid "Opens the model and reasoning choices. Press Enter or Space to open, then use the native menu to choose."
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:126
+#: globalPlugins/codexStatusAnnouncer/__init__.py:125
 msgid "Other progress"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:687
+#: globalPlugins/codexStatusAnnouncer/__init__.py:686
 msgid "Other recognized progress"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:705
+#: globalPlugins/codexStatusAnnouncer/__init__.py:704
 msgid "Output &route for this category:"
 msgstr ""
 
-#: appModules/chatgpt.py:838
+#: appModules/chatgpt.py:844
 msgid "Pause or resume Codex announcements"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:686
+#: globalPlugins/codexStatusAnnouncer/__init__.py:685
 msgid "Permission and input requests"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:125 globalPlugins/codexStatusAnnouncer/__init__.py:125
+#: globalPlugins/codexStatusAnnouncer/__init__.py:124 globalPlugins/codexStatusAnnouncer/__init__.py:124
 msgid "Permission required"
 msgstr ""
 
@@ -914,159 +914,159 @@ msgstr ""
 msgid "Pin or unpin chat"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:688
+#: globalPlugins/codexStatusAnnouncer/__init__.py:687
 msgid "Plain-language commentary"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:624
+#: globalPlugins/codexStatusAnnouncer/__init__.py:623
 msgid "Play &progress sounds for enabled announcements"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:637
+#: globalPlugins/codexStatusAnnouncer/__init__.py:636
 msgid "Play a continuous &Working sound while ChatGPT or Codex is busy"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:649
+#: globalPlugins/codexStatusAnnouncer/__init__.py:648
 msgid "Play a distinct sound when a prompt is &submitted"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:622
+#: globalPlugins/codexStatusAnnouncer/__init__.py:621
 msgid "Play a sound for task &completion or failure"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:653
+#: globalPlugins/codexStatusAnnouncer/__init__.py:652
 msgid "Play sounds when ChatGPT or Codex &monitoring becomes active or inactive"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:4369
+#: globalPlugins/codexStatusAnnouncer/__init__.py:4379
 msgid "Plugin installation complete"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:4367
+#: globalPlugins/codexStatusAnnouncer/__init__.py:4377
 msgid "Plugin installation in progress"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:4371
+#: globalPlugins/codexStatusAnnouncer/__init__.py:4381
 msgid "Plugin installation {percent} percent"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:716
+#: globalPlugins/codexStatusAnnouncer/__init__.py:715
 msgid "Preview action (&V):"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:731
+#: globalPlugins/codexStatusAnnouncer/__init__.py:730
 msgid "Preview selected &sound"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:733
+#: globalPlugins/codexStatusAnnouncer/__init__.py:732
 msgid "Preview selected s&peech"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6719 globalPlugins/codexStatusAnnouncer/core.py:2191
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6760 globalPlugins/codexStatusAnnouncer/core.py:2253
 msgid "Processing"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:574
+#: globalPlugins/codexStatusAnnouncer/__init__.py:573
 msgid "Profile used for &Full speech:"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:583
+#: globalPlugins/codexStatusAnnouncer/__init__.py:582
 msgid "Profile used for &Minimal speech:"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:627
+#: globalPlugins/codexStatusAnnouncer/__init__.py:626
 msgid "Progress sound style (&J):"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:129 globalPlugins/codexStatusAnnouncer/__init__.py:129 globalPlugins/codexStatusAnnouncer/__init__.py:6177
+#: globalPlugins/codexStatusAnnouncer/__init__.py:128 globalPlugins/codexStatusAnnouncer/__init__.py:128 globalPlugins/codexStatusAnnouncer/__init__.py:6187
 msgid "Prompt submitted"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:479
+#: globalPlugins/codexStatusAnnouncer/core.py:483
 msgid "purchase more credits in ChatGPT usage settings"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:799
+#: globalPlugins/codexStatusAnnouncer/__init__.py:798
 msgid "Raw"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:578
+#: globalPlugins/codexStatusAnnouncer/__init__.py:577
 msgid "Raw — exact exposed Codex progress text"
 msgstr ""
 
-#: appModules/chatgpt.py:787
+#: appModules/chatgpt.py:793
 msgid "Read the eighth-most-recent ChatGPT message"
 msgstr ""
 
-#: appModules/chatgpt.py:775
+#: appModules/chatgpt.py:781
 msgid "Read the fifth-most-recent ChatGPT message"
 msgstr ""
 
-#: appModules/chatgpt.py:771
+#: appModules/chatgpt.py:777
 msgid "Read the fourth-most-recent ChatGPT message"
 msgstr ""
 
-#: appModules/chatgpt.py:759
+#: appModules/chatgpt.py:765
 msgid "Read the most recent ChatGPT message"
 msgstr ""
 
-#: appModules/chatgpt.py:821
+#: appModules/chatgpt.py:827
 msgid "Read the native task timer"
 msgstr ""
 
-#: appModules/chatgpt.py:846
+#: appModules/chatgpt.py:852
 msgid "Read the next Codex announcement"
 msgstr ""
 
-#: appModules/chatgpt.py:791
+#: appModules/chatgpt.py:797
 msgid "Read the ninth-most-recent ChatGPT message"
 msgstr ""
 
-#: appModules/chatgpt.py:842
+#: appModules/chatgpt.py:848
 msgid "Read the previous Codex announcement"
 msgstr ""
 
-#: appModules/chatgpt.py:763
+#: appModules/chatgpt.py:769
 msgid "Read the second-most-recent ChatGPT message"
 msgstr ""
 
-#: appModules/chatgpt.py:783
+#: appModules/chatgpt.py:789
 msgid "Read the seventh-most-recent ChatGPT message"
 msgstr ""
 
-#: appModules/chatgpt.py:779
+#: appModules/chatgpt.py:785
 msgid "Read the sixth-most-recent ChatGPT message"
 msgstr ""
 
-#: appModules/chatgpt.py:795
+#: appModules/chatgpt.py:801
 msgid "Read the tenth-most-recent ChatGPT message"
 msgstr ""
 
-#: appModules/chatgpt.py:767
+#: appModules/chatgpt.py:773
 msgid "Read the third-most-recent ChatGPT message"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:2191
+#: globalPlugins/codexStatusAnnouncer/core.py:2253
 msgid "Reading"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:2191
+#: globalPlugins/codexStatusAnnouncer/core.py:2253
 msgid "Reading finished"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:3619
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3629
 msgid "Recent chat history is already loading"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:3673
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3683
 msgid "Recent chat history loading stopped because ChatGPT is no longer focused"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:2256 globalPlugins/codexStatusAnnouncer/__init__.py:2279
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2266 globalPlugins/codexStatusAnnouncer/__init__.py:2289
 msgid "Recent chat messages could not be read"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6923
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6964
 msgid "Recent chats cached: {count}"
 msgstr ""
 
@@ -1078,63 +1078,63 @@ msgstr ""
 msgid "Refreshing conversation messages…"
 msgstr ""
 
-#: appModules/chatgpt.py:830
+#: appModules/chatgpt.py:836
 msgid "Report current Codex activity or repeat the latest message"
 msgstr ""
 
-#: appModules/chatgpt.py:817
+#: appModules/chatgpt.py:823
 msgid "Report the files and tools attached to the ChatGPT message"
 msgstr ""
 
-#: appModules/chatgpt.py:811
+#: appModules/chatgpt.py:817
 msgid "Report whether ChatGPT's message field is set to Chat or Work; press twice to switch"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:811
+#: globalPlugins/codexStatusAnnouncer/__init__.py:810
 msgid "Review selected profiles (&S): {summary}"
 msgstr ""
 
-#: appModules/chatgpt.py:882
+#: appModules/chatgpt.py:888
 msgid "Run ChatGPT Desktop Access compatibility self-test"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:115 globalPlugins/codexStatusAnnouncer/__init__.py:872
+#: globalPlugins/codexStatusAnnouncer/__init__.py:114 globalPlugins/codexStatusAnnouncer/__init__.py:871
 msgid "Running command"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:595
+#: globalPlugins/codexStatusAnnouncer/core.py:599
 msgid "running commands"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:118
+#: globalPlugins/codexStatusAnnouncer/__init__.py:117
 msgid "Running tests"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:595
+#: globalPlugins/codexStatusAnnouncer/core.py:599
 msgid "running tests"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:508
+#: globalPlugins/codexStatusAnnouncer/__init__.py:507
 msgid "Sanitized ChatGPT Desktop Access support report saved"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6894
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6935
 msgid "Sanitized Codex diagnostics copied"
 msgstr ""
 
-#: appModules/chatgpt.py:870
+#: appModules/chatgpt.py:876
 msgid "Save a sanitized ChatGPT Desktop Access support report"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:486
+#: globalPlugins/codexStatusAnnouncer/__init__.py:485
 msgid "Save sanitized ChatGPT Desktop Access support report"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:772
+#: globalPlugins/codexStatusAnnouncer/__init__.py:771
 msgid "Save sanitized support &report…"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:116
+#: globalPlugins/codexStatusAnnouncer/__init__.py:115
 msgid "Search"
 msgstr ""
 
@@ -1146,11 +1146,11 @@ msgstr ""
 msgid "Search messages:"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:596
+#: globalPlugins/codexStatusAnnouncer/core.py:600
 msgid "searching"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:116
+#: globalPlugins/codexStatusAnnouncer/__init__.py:115
 msgid "Searching the web"
 msgstr ""
 
@@ -1158,31 +1158,31 @@ msgstr ""
 msgid "Selected message text:"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:805
+#: globalPlugins/codexStatusAnnouncer/__init__.py:804
 msgid "Selected speech profile: {detail} — {profile}. Selected Braille detail: {braille}, independent of speech."
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:537
+#: globalPlugins/codexStatusAnnouncer/__init__.py:536
 msgid "Settings are organized into pages. Press Control+Tab or Shift+Control+Tab to change pages. Select Apply or OK to save changes. Speech profile and Braille detail settings are on the Speech and Braille page."
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:948
+#: globalPlugins/codexStatusAnnouncer/__init__.py:947
 msgid "Settings could not be exported"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:987
+#: globalPlugins/codexStatusAnnouncer/__init__.py:986
 msgid "Settings could not be imported"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:989
+#: globalPlugins/codexStatusAnnouncer/__init__.py:988
 msgid "Settings imported and loaded into this panel."
 msgstr ""
 
-#: appModules/chatgpt.py:850
+#: appModules/chatgpt.py:856
 msgid "Show Codex announcement history"
 msgstr ""
 
-#: appModules/chatgpt.py:862
+#: appModules/chatgpt.py:868
 msgid "Show sanitized ChatGPT Desktop Access diagnostics"
 msgstr ""
 
@@ -1194,111 +1194,111 @@ msgstr ""
 msgid "Sidebar shown"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:633
+#: globalPlugins/codexStatusAnnouncer/__init__.py:632
 msgid "Soft"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6922
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6963
 msgid "Sound inventory: {count} files"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:696
+#: globalPlugins/codexStatusAnnouncer/__init__.py:695
 msgid "sound only"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:706
+#: globalPlugins/codexStatusAnnouncer/__init__.py:705
 msgid "Sound only"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:621
+#: globalPlugins/codexStatusAnnouncer/__init__.py:620
 msgid "Sounds"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:563
+#: globalPlugins/codexStatusAnnouncer/__init__.py:562
 msgid "Speech and Braille"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6920
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6961
 msgid "Speech enabled: {value}"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6867
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6908
 msgid "Speech history"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:696
+#: globalPlugins/codexStatusAnnouncer/__init__.py:695
 msgid "speech only"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:706
+#: globalPlugins/codexStatusAnnouncer/__init__.py:705
 msgid "Speech only"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:1044
+#: globalPlugins/codexStatusAnnouncer/__init__.py:1043
 msgid "Speech profile settings reset. Select OK to save."
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:564
+#: globalPlugins/codexStatusAnnouncer/__init__.py:563
 msgid "Speech uses one active profile at a time. Active speech detail selects Minimal or Full, and the two profile choices are saved separately. Braille detail is independent of speech."
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:799
+#: globalPlugins/codexStatusAnnouncer/__init__.py:798
 msgid "Standard"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:576
+#: globalPlugins/codexStatusAnnouncer/__init__.py:575
 msgid "Standard — action, target, counts, and useful timing"
 msgstr ""
 
-#: appModules/chatgpt.py:803
+#: appModules/chatgpt.py:809
 msgid "Start or end ChatGPT voice mode"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:3959
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3969
 msgid "Starting voice mode"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:2977
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2987
 msgid "Suggestions: {count}"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:762
+#: globalPlugins/codexStatusAnnouncer/__init__.py:761
 msgid "Support"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:751
+#: globalPlugins/codexStatusAnnouncer/__init__.py:750
 msgid "Supported application &names, comma separated:"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:2192
+#: globalPlugins/codexStatusAnnouncer/core.py:2254
 msgid "Task canceled"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:2192
+#: globalPlugins/codexStatusAnnouncer/core.py:2254
 msgid "Task finished"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:658
+#: globalPlugins/codexStatusAnnouncer/__init__.py:657
 msgid "Test command progress sound (&K)"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:560
+#: globalPlugins/codexStatusAnnouncer/__init__.py:559
 msgid "Test current announcement outputs (&T)"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:2192
+#: globalPlugins/codexStatusAnnouncer/core.py:2254
 msgid "Tests"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:2193
+#: globalPlugins/codexStatusAnnouncer/core.py:2255
 msgid "Tests failed"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:2193
+#: globalPlugins/codexStatusAnnouncer/core.py:2255
 msgid "Tests passed"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:488
+#: globalPlugins/codexStatusAnnouncer/__init__.py:487
 msgid "Text files (*.txt)|*.txt"
 msgstr ""
 
@@ -1306,11 +1306,11 @@ msgstr ""
 msgid "That ChatGPT Desktop Access command could not be completed"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:2755 globalPlugins/codexStatusAnnouncer/__init__.py:2802 globalPlugins/codexStatusAnnouncer/__init__.py:3017
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2765 globalPlugins/codexStatusAnnouncer/__init__.py:2812 globalPlugins/codexStatusAnnouncer/__init__.py:3027
 msgid "The Chat and Work switch could not be read"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:3015
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3025
 msgid "The Chat and Work switch is not shown here. It is above the message field in a new ChatGPT chat"
 msgstr ""
 
@@ -1318,47 +1318,47 @@ msgstr ""
 msgid "The chat title is unavailable"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:4585 globalPlugins/codexStatusAnnouncer/__init__.py:7027
+#: globalPlugins/codexStatusAnnouncer/__init__.py:4595 globalPlugins/codexStatusAnnouncer/__init__.py:7068
 msgid "The chat-history mode changed. Open chat history again"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:2565 globalPlugins/codexStatusAnnouncer/__init__.py:3040
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2575 globalPlugins/codexStatusAnnouncer/__init__.py:3050
 msgid "The ChatGPT and Codex mode menu could not be opened"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:2559 globalPlugins/codexStatusAnnouncer/__init__.py:3029
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2569 globalPlugins/codexStatusAnnouncer/__init__.py:3039
 msgid "The ChatGPT and Codex mode switch is not available in this view"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:3969
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3979
 msgid "The ChatGPT voice control could not be activated"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:518
+#: globalPlugins/codexStatusAnnouncer/__init__.py:517
 msgid "The Codex usage dashboard could not be opened"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:922
+#: globalPlugins/codexStatusAnnouncer/__init__.py:921
 msgid "The complete release history could not be opened"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:2822 globalPlugins/codexStatusAnnouncer/__init__.py:2889 globalPlugins/codexStatusAnnouncer/__init__.py:2988
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2832 globalPlugins/codexStatusAnnouncer/__init__.py:2899 globalPlugins/codexStatusAnnouncer/__init__.py:2998
 msgid "The message attachments could not be read"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:506
+#: globalPlugins/codexStatusAnnouncer/__init__.py:505
 msgid "The sanitized support report could not be saved"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:4599 globalPlugins/codexStatusAnnouncer/__init__.py:4614
+#: globalPlugins/codexStatusAnnouncer/__init__.py:4609 globalPlugins/codexStatusAnnouncer/__init__.py:4624
 msgid "The selected archived {agent} chat could not be opened"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:4029 globalPlugins/codexStatusAnnouncer/__init__.py:4037
+#: globalPlugins/codexStatusAnnouncer/__init__.py:4039 globalPlugins/codexStatusAnnouncer/__init__.py:4047
 msgid "The selected chat action could not be completed"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:4629
+#: globalPlugins/codexStatusAnnouncer/__init__.py:4639
 msgid "The selected {agent} chat could not be opened"
 msgstr ""
 
@@ -1366,195 +1366,195 @@ msgstr ""
 msgid "The sidebar is unavailable"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:113 globalPlugins/codexStatusAnnouncer/__init__.py:113 globalPlugins/codexStatusAnnouncer/__init__.py:2122 globalPlugins/codexStatusAnnouncer/__init__.py:678
+#: globalPlugins/codexStatusAnnouncer/__init__.py:112 globalPlugins/codexStatusAnnouncer/__init__.py:112 globalPlugins/codexStatusAnnouncer/__init__.py:2132 globalPlugins/codexStatusAnnouncer/__init__.py:677
 msgid "Thinking"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:597
+#: globalPlugins/codexStatusAnnouncer/core.py:601
 msgid "thinking"
 msgstr ""
 
-#: appModules/chatgpt.py:858
+#: appModules/chatgpt.py:864
 msgid "Toggle Codex privacy redaction"
 msgstr ""
 
-#: appModules/chatgpt.py:834
+#: appModules/chatgpt.py:840
 msgid "Toggle Minimal and Full Codex announcements"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:628
+#: globalPlugins/codexStatusAnnouncer/__init__.py:627
 msgid "Tones — musical earcons"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:119
+#: globalPlugins/codexStatusAnnouncer/__init__.py:118
 msgid "Tool"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:2193
+#: globalPlugins/codexStatusAnnouncer/core.py:2255
 msgid "Tool operation"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:684
+#: globalPlugins/codexStatusAnnouncer/__init__.py:683
 msgid "Tool use"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:3000
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3010
 msgid "Tools: {tools}"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:494 globalPlugins/codexStatusAnnouncer/core.py:509
+#: globalPlugins/codexStatusAnnouncer/core.py:498 globalPlugins/codexStatusAnnouncer/core.py:513
 msgid "try again {when}"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:4078
+#: globalPlugins/codexStatusAnnouncer/__init__.py:4088
 msgid "Unarchive confirmation opened; move to the Unarchive and open button"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:3962
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3972
 msgid "Unmuting microphone"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:475
+#: globalPlugins/codexStatusAnnouncer/core.py:479
 msgid "upgrade to Pro"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:477
+#: globalPlugins/codexStatusAnnouncer/core.py:481
 msgid "upgrade your plan"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:511
+#: globalPlugins/codexStatusAnnouncer/core.py:515
 msgid "Usage limit reached"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:737
+#: globalPlugins/codexStatusAnnouncer/__init__.py:736
 msgid "Use ChatGPT's embedded browser like any other web page in NVDA. Enter or Space activates the current control. Tab and Shift+Tab move between controls. NVDA browse-mode commands work normally."
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:2194
+#: globalPlugins/codexStatusAnnouncer/core.py:2256
 msgid "User input required"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:119
+#: globalPlugins/codexStatusAnnouncer/__init__.py:118
 msgid "Using tool"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:596
+#: globalPlugins/codexStatusAnnouncer/core.py:600
 msgid "using tools"
 msgstr ""
 
 #: globalPlugins/codexStatusAnnouncer/__init__.py:89
-msgid "Version 2026.3.0\n\nWhat's new:\n• Working sounds and progress updates follow ChatGPT's own task timer. A new command, Read the native task timer, can be assigned in Input Gestures.\n• NVDA announces the chat title once when you switch chats, and NVDA+Shift+C repeats it.\n• Control+1 through Control+0 read the messages of the conversation you are in, in any ChatGPT interface language.\n• New commands, assignable in Input Gestures, move to the first project or recent chat in the sidebar, or archive the focused sidebar chat. NVDA also says when the sidebar is shown or hidden.\n• German, Spanish, and Brazilian Portuguese translations."
+msgid "Version 2026.3.1\n\nWhat's new:\n• The Working sound plays again while ChatGPT runs a command, which shows no timer.\n• Control+1 through Control+0 read emails that ChatGPT drafts, and no longer add the date to the end of a message.\n• The Read aloud button under each ChatGPT response is no longer mistaken for activity, which could keep the Working sound playing.\n• Archiving a sidebar chat no longer fails repeatedly if ChatGPT updates the list while it is checking."
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:2354
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2364
 msgid "Version: {version}\nChatGPT app: {appVersion}\nChatGPT compatibility check: {compatibility}\nVerbosity: {verbosity}\nFull speech profile: {profile}\nMinimal speech profile: {minimalProfile}\nBraille detail: {brailleDetail}\nSound style: {style}\nClick volume: {volume}\nMonitoring attached: {attached}\nBackground state: {state}\nPaused: {paused}\nActive category: {category}\nLast state reason: {reason}\nLast submission signal: {signal}\nCodex document switches: {switches}\nFull buffer inspections: {inspections}\nLightweight ticks without inspection: {skipped}\nConversation scan timing: {scanTiming}\nBackground mode-probe timing: {modeTiming}\nPrompt typing protection: {typingProtection}\nPreserved Braille compositions: {braillePreserved}\nSuppressed disruptive conversation updates: {conversationUpdates}\nLast inspection error: {error}\nEmbedded browser focus detected: {browserFocused}\nNative browser interaction: yes\nEmbedded browser loading announcements: {browserProgress}\nSpeech history entries: {speechHistory}\nBraille history entries: {brailleHistory}\nRecent chats cached: {recent}\nArchived chats cached: {archived}\nConfiguration repairs this session: {repairs}\nSupported applications: {apps}\nSpeech: {speech}\nBraille: {braille}\nStable conversation reading: {protectBraille}\nUrgent speech interruption: {interrupt}\nProgress sounds: {sounds}\nCategory output routing:\n{routing}"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:770
+#: globalPlugins/codexStatusAnnouncer/__init__.py:769
 msgid "View complete release &history…"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:768
+#: globalPlugins/codexStatusAnnouncer/__init__.py:767
 msgid "View current release &notes…"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:3955
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3965
 msgid "Voice mode control is not available in this ChatGPT view"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:3923
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3933
 msgid "Voice mode ended"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:3922
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3932
 msgid "Voice mode started"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:3941
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3951
 msgid "Voice mode state could not be confirmed"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:126
+#: globalPlugins/codexStatusAnnouncer/__init__.py:125
 msgid "Waiting"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:2194
+#: globalPlugins/codexStatusAnnouncer/core.py:2256
 msgid "Waiting for command"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:2195
+#: globalPlugins/codexStatusAnnouncer/core.py:2257
 msgid "Waiting for tool"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:758
+#: globalPlugins/codexStatusAnnouncer/__init__.py:757
 msgid "Warning: NVDA debug logging records spoken Full-mode text, including commands, even when add-on diagnostics are sanitized."
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:2195
+#: globalPlugins/codexStatusAnnouncer/core.py:2257
 msgid "Web search"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:2195
+#: globalPlugins/codexStatusAnnouncer/core.py:2257
 msgid "Web search finished"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:681
+#: globalPlugins/codexStatusAnnouncer/__init__.py:680
 msgid "Web searches"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:714
+#: globalPlugins/codexStatusAnnouncer/__init__.py:713
 msgid "Wording and Preview"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:2196
+#: globalPlugins/codexStatusAnnouncer/core.py:2258
 msgid "Work"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:114 globalPlugins/codexStatusAnnouncer/__init__.py:114 globalPlugins/codexStatusAnnouncer/__init__.py:2190
+#: globalPlugins/codexStatusAnnouncer/__init__.py:113 globalPlugins/codexStatusAnnouncer/__init__.py:113 globalPlugins/codexStatusAnnouncer/__init__.py:2200 globalPlugins/codexStatusAnnouncer/__init__.py:6750
 msgid "Working"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:598 globalPlugins/codexStatusAnnouncer/core.py:598
+#: globalPlugins/codexStatusAnnouncer/core.py:602 globalPlugins/codexStatusAnnouncer/core.py:602
 msgid "working"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:679
+#: globalPlugins/codexStatusAnnouncer/__init__.py:678
 msgid "Working and analysis"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:641
+#: globalPlugins/codexStatusAnnouncer/__init__.py:640
 msgid "Working sound &interval (milliseconds):"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:597
+#: globalPlugins/codexStatusAnnouncer/core.py:601
 msgid "working with files"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:2196
+#: globalPlugins/codexStatusAnnouncer/core.py:2258
 msgid "Writing"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:2196
+#: globalPlugins/codexStatusAnnouncer/core.py:2258
 msgid "Writing finished"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6919 globalPlugins/codexStatusAnnouncer/__init__.py:6920 globalPlugins/codexStatusAnnouncer/__init__.py:6921 globalPlugins/codexStatusAnnouncer/__init__.py:6927 globalPlugins/codexStatusAnnouncer/__init__.py:6930
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6960 globalPlugins/codexStatusAnnouncer/__init__.py:6961 globalPlugins/codexStatusAnnouncer/__init__.py:6962 globalPlugins/codexStatusAnnouncer/__init__.py:6968 globalPlugins/codexStatusAnnouncer/__init__.py:6971
 msgid "yes"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:2288 globalPlugins/codexStatusAnnouncer/messageListDialog.py:62
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2298 globalPlugins/codexStatusAnnouncer/messageListDialog.py:62
 msgid "You"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:4017
+#: globalPlugins/codexStatusAnnouncer/__init__.py:4027
 msgid "{action} requested"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6726
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6767
 msgid "{activity} still running"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:6721
+#: globalPlugins/codexStatusAnnouncer/__init__.py:6762
 msgid "{activity} still running, {duration}"
 msgstr ""
 
@@ -1562,103 +1562,103 @@ msgstr ""
 msgid "{agent} chat history"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:7034
+#: globalPlugins/codexStatusAnnouncer/__init__.py:7075
 msgid "{agent} chat history is refreshing"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:593
+#: globalPlugins/codexStatusAnnouncer/core.py:597
 msgid "{agent} is idle"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:606
+#: globalPlugins/codexStatusAnnouncer/core.py:610
 msgid "{agent} is still {activity}"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:603
+#: globalPlugins/codexStatusAnnouncer/core.py:607
 msgid "{agent} is still {activity}, {duration}"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:1998
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2008
 msgid "{count} conversation messages loaded"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:573
+#: globalPlugins/codexStatusAnnouncer/core.py:577
 msgid "{count} hour"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:573
+#: globalPlugins/codexStatusAnnouncer/core.py:577
 msgid "{count} hours"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:576
+#: globalPlugins/codexStatusAnnouncer/core.py:580
 msgid "{count} minute"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:576
+#: globalPlugins/codexStatusAnnouncer/core.py:580
 msgid "{count} minutes"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:579
+#: globalPlugins/codexStatusAnnouncer/core.py:583
 msgid "{count} second"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:2244 globalPlugins/codexStatusAnnouncer/core.py:2290 globalPlugins/codexStatusAnnouncer/core.py:579
+#: globalPlugins/codexStatusAnnouncer/core.py:2306 globalPlugins/codexStatusAnnouncer/core.py:2352 globalPlugins/codexStatusAnnouncer/core.py:583
 msgid "{count} seconds"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:516
+#: globalPlugins/codexStatusAnnouncer/core.py:520
 msgid "{first} or {last}"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:518
+#: globalPlugins/codexStatusAnnouncer/core.py:522
 msgid "{first}, {middle}, or {last}"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:5870
+#: globalPlugins/codexStatusAnnouncer/__init__.py:5880
 msgid "{item}, menu item"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:2981
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2991
 msgid "{label}, {position} of {count}"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:783
+#: globalPlugins/codexStatusAnnouncer/__init__.py:782
 msgid "{label}: {state}; {output}"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:524
+#: globalPlugins/codexStatusAnnouncer/core.py:528
 msgid "{message}. Check ChatGPT usage settings for reset details."
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/core.py:521
+#: globalPlugins/codexStatusAnnouncer/core.py:525
 msgid "{message}. You can {actions}."
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:2576
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2586
 msgid "{mode} mode. Mode selector open. Use Up or Down Arrow and Enter to choose a mode."
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:3013
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3023
 msgid "{mode} selected"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:3010
+#: globalPlugins/codexStatusAnnouncer/__init__.py:3020
 msgid "{mode} selected. Press twice quickly to switch to {other}"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:1513
+#: globalPlugins/codexStatusAnnouncer/__init__.py:1512
 msgid "{native} {help}"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:5499
+#: globalPlugins/codexStatusAnnouncer/__init__.py:5509
 msgid "{option} added"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:5501
+#: globalPlugins/codexStatusAnnouncer/__init__.py:5511
 msgid "{option} chosen"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:5411 globalPlugins/codexStatusAnnouncer/__init__.py:5421 globalPlugins/codexStatusAnnouncer/__init__.py:5449 globalPlugins/codexStatusAnnouncer/__init__.py:5461 globalPlugins/codexStatusAnnouncer/__init__.py:5470 globalPlugins/codexStatusAnnouncer/__init__.py:5504
+#: globalPlugins/codexStatusAnnouncer/__init__.py:5421 globalPlugins/codexStatusAnnouncer/__init__.py:5431 globalPlugins/codexStatusAnnouncer/__init__.py:5459 globalPlugins/codexStatusAnnouncer/__init__.py:5471 globalPlugins/codexStatusAnnouncer/__init__.py:5480 globalPlugins/codexStatusAnnouncer/__init__.py:5514
 msgid "{option} could not be chosen. Open Add files and more again"
 msgstr ""
 
@@ -1670,6 +1670,6 @@ msgstr ""
 msgid "{shown} of {total} cached messages shown; older messages remain in ChatGPT's conversation view"
 msgstr ""
 
-#: globalPlugins/codexStatusAnnouncer/__init__.py:2289
+#: globalPlugins/codexStatusAnnouncer/__init__.py:2299
 msgid "{speaker}: {text}"
 msgstr ""

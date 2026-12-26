@@ -1,5 +1,5 @@
 param(
-	[string]$Version = "2026.3.0",
+	[string]$Version = "2026.3.1",
 	[string]$PythonPath = "python"
 )
 

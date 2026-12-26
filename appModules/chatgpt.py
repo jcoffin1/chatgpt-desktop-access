@@ -747,6 +747,12 @@ class AppModule(appModuleHandler.AppModule):
 					if not chats:
 						ui.message(_("Chat archived. No other chats in this list"))
 					return
+		except COMError:
+			# Chromium removes the archived row while it is being read. Check again
+			# next time; the request still ends after checksLeft attempts.
+			if self._chatArchiveRequest is None:
+				ui.message(_("Chat archived. Could not restore focus in the list"))
+				return
 		except (LookupError, NotImplementedError):
 			if self._chatArchiveRequest is None:
 				ui.message(_("Chat archived. Could not restore focus in the list"))

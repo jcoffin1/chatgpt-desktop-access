@@ -1682,3 +1682,21 @@ msgstr "Se muestran {shown} de {total} mensajes en caché; los más antiguos sig
 #: globalPlugins/codexStatusAnnouncer/__init__.py:2257
 msgid "{speaker}: {text}"
 msgstr "{speaker}: {text}"
+
+#: globalPlugins/codexStatusAnnouncer/__init__.py:89
+msgid ""
+"Version 2026.3.1\n"
+"\n"
+"What's new:\n"
+"• The Working sound plays again while ChatGPT runs a command, which shows no timer.\n"
+"• Control+1 through Control+0 read emails that ChatGPT drafts, and no longer add the date to the end of a message.\n"
+"• The Read aloud button under each ChatGPT response is no longer mistaken for activity, which could keep the Working sound playing.\n"
+"• Archiving a sidebar chat no longer fails repeatedly if ChatGPT updates the list while it is checking."
+msgstr ""
+"Versión 2026.3.1\n"
+"\n"
+"Novedades:\n"
+"• El sonido de trabajo vuelve a sonar mientras ChatGPT ejecuta un comando, que no muestra temporizador.\n"
+"• Control+1 a Control+0 leen los correos que redacta ChatGPT y ya no añaden la fecha al final de un mensaje.\n"
+"• El botón Leer en voz alta bajo cada respuesta de ChatGPT ya no se confunde con actividad, lo que podía mantener el sonido de trabajo.\n"
+"• Archivar un chat de la barra lateral ya no falla repetidamente si ChatGPT actualiza la lista durante la comprobación."

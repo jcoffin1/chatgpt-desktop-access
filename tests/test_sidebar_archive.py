@@ -110,6 +110,34 @@ class SidebarArchiveTests(unittest.TestCase):
 		self.assertTrue(self.header.focused)
 		self.assertEqual(["Chat archived. No other chats in this list"], self.messages)
 
+	def test_vanishing_list_during_confirmation_retries_instead_of_raising(self):
+		self.app.script_archiveSidebarChat(None)
+		comError = sys.modules["comtypes"].COMError
+		rows = self.rows
+		remaining = list(rows.children)
+		# The sidebar-state check reads the list first and already tolerates this.
+		failures = [comError("object gone"), comError("object gone")]
+
+		class VanishingList(Node):
+			@property
+			def children(self):
+				if failures:
+					raise failures.pop()
+				return remaining
+
+			@children.setter
+			def children(self, value):
+				pass
+
+		rows.__class__ = VanishingList
+		remaining.pop(0)
+		# The first check meets a list Chromium is replacing; it must not raise.
+		self.app._titleWatch.run()
+		self.assertIsNotNone(self.app._chatArchiveRequest)
+		self.app._titleWatch.run()
+		self.assertTrue(self.second.focused)
+		self.assertIsNone(self.app._chatArchiveRequest)
+
 	def test_command_does_not_archive_from_editor(self):
 		self.focus = self.editor
 		self.app.script_archiveSidebarChat(None)

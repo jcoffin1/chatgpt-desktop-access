@@ -461,6 +461,59 @@ class StatusMessageTests(unittest.TestCase):
 			self.assertEqual(b"first\nsecond\nthird\n", packageBuilder.packageData(textPath))
 			self.assertEqual(binary, packageBuilder.packageData(binaryPath))
 
+	def test_working_sound_plays_for_turns_without_a_native_timer_only_while_stop_shows(self):
+		# ChatGPT 26.1218 shows "Running command" and Stop, but no "Working for"
+		# timer, while it runs a command; the Working sound was silent then.
+		tree = ast.parse(PLUGIN_PATH.read_text(encoding="utf-8"))
+		pluginClass = next(node for node in tree.body if isinstance(node, ast.ClassDef) and node.name == "GlobalPlugin")
+		method = next(node for node in pluginClass.body if isinstance(node, ast.FunctionDef) and node.name == "_playFallbackWorkingClick")
+		played = []
+		conf = {
+			"workingClickStartDelayMs": 500, "workingClickIntervalMs": 1400, "continuousWorkingClicks": True,
+			"progressSoundStyle": "clicks", "clickVolume": "normal", "outputWorking": "all",
+			"speech": True, "braille": True, "soundWhenSpeechUnavailable": True,
+		}
+		namespace = {
+			"_settings": lambda: conf, "_": lambda text: text,
+			"CATEGORY_OUTPUT_CONFIG": {"working": "outputWorking"},
+			"categoryOutputActions": core.categoryOutputActions,
+			"shouldPlayContinuousWorkingClick": core.shouldPlayContinuousWorkingClick,
+			"_playProgressSound": lambda category, *args: played.append(category) or True,
+		}
+		exec(compile(ast.Module(body=[method], type_ignores=[]), str(PLUGIN_PATH), "exec"), namespace)
+
+		class Subject:
+			_busy = True
+			_stopControlVisible = True
+			_paused = False
+			_nativeTimerSeconds = None
+			_pendingResponseCompletionAt = 0.0
+			_busySince = 100.0
+			_fallbackWorkingClickAt = 0.0
+			_playFallbackWorkingClick = namespace["_playFallbackWorkingClick"]
+
+		subject = Subject()
+		subject._playFallbackWorkingClick(100.2)
+		self.assertEqual([], played)
+		subject._playFallbackWorkingClick(100.6)
+		self.assertEqual(["working"], played)
+		subject._playFallbackWorkingClick(101.5)
+		self.assertEqual(1, len(played))
+		subject._playFallbackWorkingClick(102.1)
+		self.assertEqual(2, len(played))
+		# ChatGPT's own timer takes over when it shows one.
+		subject._nativeTimerSeconds = 12
+		subject._playFallbackWorkingClick(110.0)
+		self.assertEqual(2, len(played))
+		subject._nativeTimerSeconds = None
+		# Without the Stop button the turn is over, so the sound cannot stick.
+		subject._stopControlVisible = False
+		subject._playFallbackWorkingClick(120.0)
+		self.assertEqual(2, len(played))
+		subject._stopControlVisible, subject._busy = True, False
+		subject._playFallbackWorkingClick(130.0)
+		self.assertEqual(2, len(played))
+
 	def test_chatgpt_document_drops_per_word_highlight_marks_only_in_its_own_page(self):
 		self.assertTrue(core.isChatGPTInterfaceDocumentUrl("app://-/index.html"))
 		self.assertTrue(core.isChatGPTInterfaceDocumentUrl(""))
@@ -812,7 +865,7 @@ class StatusMessageTests(unittest.TestCase):
 		self.assertEqual("codexStatusAnnouncer", metadata["addonId"])
 		self.assertEqual(expectedVersion, metadata["addonVersionName"])
 		self.assertEqual(expectedVersionNumber, metadata["addonVersionNumber"])
-		self.assertEqual({"major": 2026, "minor": 3, "patch": 0}, metadata["lastTestedVersion"])
+		self.assertEqual({"major": 2026, "minor": 3, "patch": 2}, metadata["lastTestedVersion"])
 		self.assertEqual(url, metadata["URL"])
 		self.assertEqual(64, len(metadata["sha256"]))
 		self.assertEqual("ChatGPT Desktop Access for NVDA", metadata["displayName"])
@@ -1223,7 +1276,7 @@ class StatusMessageTests(unittest.TestCase):
 		self.assertIn("url = https://github.com/jcoffin1/chatgpt-desktop-access", manifest)
 		self.assertIn("docFileName = readme.md", manifest)
 		self.assertIn("minimumNVDAVersion = 2023.1.0", manifest)
-		self.assertIn("lastTestedNVDAVersion = 2026.3.0", manifest)
+		self.assertIn("lastTestedNVDAVersion = 2026.3.2", manifest)
 		self.assertIn("updateChannel = None", manifest)
 		self.assertIn('"protectBrailleReading": "boolean(default=True)"', plugin)
 		self.assertIn('conf["protectBrailleReading"], self._appFocusState', plugin)
@@ -4069,6 +4122,58 @@ class StatusMessageTests(unittest.TestCase):
 				self.assertEqual((("user", "Question actuelle"), ("assistant", "Réponse actuelle")), messages)
 				self.assertFalse(looksLikeBlankCodexConversation(f"ChatGPT a dit : Réponse actuelle {prompt}"))
 
+	def test_recent_message_scan_reads_email_drafts_and_leaves_out_dates(self):
+		# The structure ChatGPT 26.1212 shows for an email it drafted, from NVDA's
+		# browse-mode document on 2026-12-17.
+		class Field:
+			def __init__(self, command="controlStart", **values):
+				self.command = command
+				self.field = values
+
+		end = Field("controlEnd")
+		block = {"IAccessible2::attribute_display": "block"}
+		collector = ChatMessageFieldCollector(
+			{"edit", "button", "menubutton", "togglebutton"}, "edit", isCodexPromptLabel,
+		)
+		fields = (
+			"Tue, Dec 8 at 6:22 PM",
+			"You said:",
+			Field(**block), "Help me write an email. Hello,", end,
+			Field(**block), "Than", end,
+			Field(**block), "Dec 8, 6:22 PM", end,
+			Field(role="button", name="Copy message"), "Copy message", end,
+			"ChatGPT said:",
+			Field(role="button", name="Edit"), "Edit", end,
+			Field(role="menubutton", name="Open email in app"), "Open email in app", end,
+			Field(role="edit", name="Subject", **{"IAccessible2::attribute_tag": "textarea"}), "Accessible alternative", end,
+			Field(role="edit", name="Start writing", **{
+				"IAccessible2::attribute_class": "ProseMirror content-xaiQhS leading-relaxed",
+			}),
+			Field(**block), "Hello,", end,
+			Field(**block), "Thank you for your help.", end,
+			end,
+			Field(role="menubutton", name="Feedback"), "Feedback", end,
+			Field(role="togglebutton", name="Read aloud"), "Read aloud", end,
+			Field(**block), "Dec 8, 6:22 PM", end,
+			Field(role="edit", name="Work with ChatGPT", **{
+				"IAccessible2::attribute_class": "ProseMirror ProseMirror-focused",
+			}),
+		)
+		messages = chatMessagesFromTokens(token for field in fields for token in collector.feed(field))
+		self.assertTrue(collector.promptReached)
+		self.assertEqual((
+			("user", "Help me write an email. Hello, Than"),
+			("assistant", "Accessible alternative Hello, Thank you for your help."),
+		), messages)
+		self.assertTrue(core.isChatGPTComposerEditorClass("ProseMirror"))
+		self.assertTrue(core.isChatGPTComposerEditorClass("ProseMirror ProseMirror-focused"))
+		self.assertFalse(core.isChatGPTComposerEditorClass("ProseMirror content-xaiQhS leading-relaxed"))
+		self.assertFalse(core.isChatGPTComposerEditorClass("w-full resize-none"))
+		for date in ("Dec 8, 6:22 PM", "Tue, Dec 8 at 6:22 PM", "8 déc. à 18:22", "Monday, Jan 12, 2027 at 9:05 am"):
+			self.assertTrue(core.isChatMessageTrailingUiText(date), date)
+		for text in ("Meet me Dec 8 at noon", "December 8", "Version 2026.3.0"):
+			self.assertFalse(core.isChatMessageTrailingUiText(text), text)
+
 	def test_recent_message_scan_uses_chromium_fields_with_unknown_labels(self):
 		class Field:
 			def __init__(self, command="controlStart", **values):
@@ -4688,10 +4793,13 @@ class StatusMessageTests(unittest.TestCase):
 			node for node in pluginTree.body
 			if isinstance(node, ast.FunctionDef) and node.name in ("_domClassNames", "_isPromptEditor")
 		]
-		namespace = {"CHATGPT_PROMPT_EDITOR_CLASS": core.CHATGPT_PROMPT_EDITOR_CLASS, "MODE_SWITCH_BUTTON_LABELS": core.MODE_SWITCH_BUTTON_LABELS, "SOURCES_MENU_BUTTON_NAME": core.SOURCES_MENU_BUTTON_NAME, "ADD_FILES_BUTTON_NAME": core.ADD_FILES_BUTTON_NAME,}
+		namespace = {"CHATGPT_PROMPT_EDITOR_CLASS": core.CHATGPT_PROMPT_EDITOR_CLASS, "isChatGPTComposerEditorClass": core.isChatGPTComposerEditorClass, "MODE_SWITCH_BUTTON_LABELS": core.MODE_SWITCH_BUTTON_LABELS, "SOURCES_MENU_BUTTON_NAME": core.SOURCES_MENU_BUTTON_NAME, "ADD_FILES_BUTTON_NAME": core.ADD_FILES_BUTTON_NAME,}
 		exec(compile(ast.Module(body=functions, type_ignores=[]), str(PLUGIN_PATH), "exec"), namespace)
 		isPromptEditor = namespace["_isPromptEditor"]
 		ia2Prompt = type("IA2", (), {"IA2Attributes": {"class": "ProseMirror"}})()
+		# An email ChatGPT drafts uses the same editor with page styling classes.
+		emailBody = type("IA2", (), {"IA2Attributes": {"class": "ProseMirror content-xaiQhS leading-relaxed"}})()
+		self.assertFalse(isPromptEditor(emailBody))
 		element = type("Element", (), {"CurrentClassName": "ProseMirror"})()
 		uiaPrompt = type("UIA", (), {"IA2Attributes": None, "UIAElement": element})()
 		other = type("Other", (), {"IA2Attributes": {"class": "ProseMirrorLike text-sm"}})()
@@ -6298,6 +6406,13 @@ class StatusMessageTests(unittest.TestCase):
 			self.assertTrue(isKnownNonStatusButton(label), label)
 		self.assertFalse(isKnownNonStatusButton("Unexpected new control"))
 		self.assertFalse(isKnownNonStatusButton("Running command"))
+		# ChatGPT 26.1212 shows these under every response. "Read aloud" read as
+		# Codex's completed "Read <file>" step, so the scan always found activity.
+		for label in ("Read aloud", "Stop reading", "Feedback", "Good response", "Bad response", "More actions"):
+			self.assertTrue(isKnownNonStatusButton(label), label)
+			self.assertEqual("", firstStatusLabel(label), label)
+			self.assertEqual(("", ""), core.statusDetails(label), label)
+		self.assertEqual("completion", core.statusDetails("Read app/main.py")[0])
 		for label in (
 			"Share", "Copy", "Copy message", "Read aloud", "Regenerate response",
 			"Good response", "Bad response", "More actions", "Previous response",

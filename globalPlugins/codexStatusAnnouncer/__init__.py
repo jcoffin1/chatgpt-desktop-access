@@ -57,14 +57,14 @@ from .core import (
 from .core import attachmentPopupStructureSummary, isAttachmentButtonLikeLabel
 from .core import chatGPTAppVersionSummary, otherComposerMode, selectedComposerMode
 from .core import chatGPTCompatibilityFindings, submittedTurnFinishedUnseen
-from .core import isChatGPTInterfaceDocumentUrl, withoutWordHighlightMarks
+from .core import isChatGPTComposerEditorClass, isChatGPTInterfaceDocumentUrl, withoutWordHighlightMarks
 from .core import (
 	SUGGESTION_MENU_CLOSE_KEYS, SUGGESTION_MENU_EDIT_KEYS, SUGGESTION_MENU_MOVE_KEYS,
 	SUGGESTION_MENU_TRIGGER_CHARACTERS, attachmentOptionKey, gestureKeyName, suggestionMenuReading,
 )
 from .core import COMPOSER_FILE_CLASS, COMPOSER_TOOL_ICON_CLASS, uniqueLabels
 from .core import (
-	ADD_FILES_BUTTON_NAME, CHATGPT_PROMPT_EDITOR_CLASS, COMPOSER_MODE_GROUP_NAME,
+	ADD_FILES_BUTTON_NAME, COMPOSER_MODE_GROUP_NAME,
 	MODE_SWITCH_BUTTON_LABELS, SOURCES_MENU_BUTTON_NAME,
 )
 from .core import ATTACHMENT_POPUP_CLASS_KEY, ATTACHMENT_POPUP_HEADER_CLASS, ATTACHMENT_POPUP_HINT_LABELS, ATTACHMENT_POPUP_ROW_CLASS, attachmentPopupOptionsFromRows, slowScanPauseSeconds, withAttachmentOptionTitles
@@ -79,7 +79,7 @@ from .soundOutput import (
 addonHandler.initTranslation()
 
 CONFIG_SECTION = "codexStatusAnnouncer"
-ADDON_VERSION = "2026.3.0"
+ADDON_VERSION = "2026.3.1"
 CHAT_TITLE_RETRY_DELAY_MS = 100
 CHAT_TITLE_SWITCH_QUIET_SECONDS = 1.5
 CHAT_TITLE_FOCUS_QUIET_SECONDS = 0.8
@@ -87,13 +87,12 @@ CHATGPT_USAGE_URL = "https://chatgpt.com/settings/usage"
 DEFAULT_SUPPORTED_APP_NAMES = "chatgpt,codex"
 APP_MODULE_ALIASES = (("codex", "chatgpt"),)
 CURRENT_RELEASE_NOTES = _(
-	"Version 2026.3.0\n\n"
+	"Version 2026.3.1\n\n"
 	"What's new:\n"
-	"• Working sounds and progress updates follow ChatGPT's own task timer. A new command, Read the native task timer, can be assigned in Input Gestures.\n"
-	"• NVDA announces the chat title once when you switch chats, and NVDA+Shift+C repeats it.\n"
-	"• Control+1 through Control+0 read the messages of the conversation you are in, in any ChatGPT interface language.\n"
-	"• New commands, assignable in Input Gestures, move to the first project or recent chat in the sidebar, or archive the focused sidebar chat. NVDA also says when the sidebar is shown or hidden.\n"
-	"• German, Spanish, and Brazilian Portuguese translations."
+	"• The Working sound plays again while ChatGPT runs a command, which shows no timer.\n"
+	"• Control+1 through Control+0 read emails that ChatGPT drafts, and no longer add the date to the end of a message.\n"
+	"• The Read aloud button under each ChatGPT response is no longer mistaken for activity, which could keep the Working sound playing.\n"
+	"• Archiving a sidebar chat no longer fails repeatedly if ChatGPT updates the list while it is checking."
 )
 VERBOSITY_CHOICES = ("minimal", "full")
 FULL_SPEECH_PROFILE_CHOICES = ("standard", "developer", "raw")
@@ -1319,7 +1318,7 @@ def _domClassNames(obj):
 
 def _isPromptEditor(obj):
 	"""Recognize ChatGPT's prompt editor, a ProseMirror field, whatever its label says."""
-	return CHATGPT_PROMPT_EDITOR_CLASS in _domClassNames(obj).split()
+	return isChatGPTComposerEditorClass(_domClassNames(obj))
 
 
 def _roleName(obj):
@@ -1591,6 +1590,8 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 		self._nativeTimerTurn = None
 		self._nativeHeartbeatAt = None
 		self._nativeClickAt = None
+		self._busySince = 0.0
+		self._fallbackWorkingClickAt = 0.0
 		self._unsupportedScanBuffer = None
 		self._conversationWindowHandle = 0
 		self._conversationWindowUnavailableAt = 0.0
@@ -1957,9 +1958,17 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 
 	def _newChatMessageFieldCollector(self, stopAtPrompt=True):
 		interactiveRoles = {
-			Role.BUTTON, Role.EDITABLETEXT, Role.COMBOBOX, Role.LIST, Role.TREEVIEW,
-			Role.CHECKBOX, Role.RADIOBUTTON,
-		}
+			getattr(Role, name, None) for name in (
+				"BUTTON", "EDITABLETEXT", "COMBOBOX", "LIST", "TREEVIEW", "CHECKBOX", "RADIOBUTTON",
+				"MENUBUTTON", "TOGGLEBUTTON",
+			)
+		} - {None}
+		# Used when Chromium does not report CSS display for a control.
+		blockRoles = {
+			getattr(Role, name, None) for name in (
+				"PARAGRAPH", "SECTION", "HEADING", "LISTITEM", "SEPARATOR", "BLOCKQUOTE", "TABLEROW",
+			)
+		} - {None}
 		invisible = getattr(State, "INVISIBLE", None)
 		promptIdentifier = None
 		if stopAtPrompt:
@@ -1974,6 +1983,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 			interactiveRoles, Role.EDITABLETEXT, isCodexPromptLabel,
 			((invisible,) if invisible is not None else ()), stopAtPrompt,
 			headingRole=Role.HEADING, focusableState=State.FOCUSABLE, promptIdentifier=promptIdentifier,
+			blockRoles=blockRoles,
 		)
 
 	def _cacheRecentChatMessages(self, messages):
@@ -2659,7 +2669,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 				prompt = None
 				for index in range(edits.Length if edits else 0):
 					element = edits.GetElement(index)
-					if CHATGPT_PROMPT_EDITOR_CLASS in str(element.CurrentClassName or "").split():
+					if isChatGPTComposerEditorClass(element.CurrentClassName):
 						promptNames.append(str(element.CurrentName or ""))
 						prompt = prompt or element
 				buttons = root.FindAll(UIAHandler.TreeScope_Descendants, buttonCondition)
@@ -2845,7 +2855,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 						if not candidate:
 							break
 						edit = candidate.FindFirst(UIAHandler.TreeScope_Descendants, editCondition)
-						if edit and CHATGPT_PROMPT_EDITOR_CLASS in str(edit.CurrentClassName or "").split():
+						if edit and isChatGPTComposerEditorClass(edit.CurrentClassName):
 							composer, editor = candidate, edit
 							break
 					if composer:
@@ -5240,7 +5250,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 				tokens,
 				lambda field: field.get("role") == Role.EDITABLETEXT and (
 					isCodexPromptLabel(field.get("name", ""))
-					or CHATGPT_PROMPT_EDITOR_CLASS in str(field.get(ATTACHMENT_POPUP_CLASS_KEY, "") or "").split()
+					or isChatGPTComposerEditorClass(field.get(ATTACHMENT_POPUP_CLASS_KEY, ""))
 				),
 			)
 		except Exception:
@@ -6640,6 +6650,10 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 			log.debugWarning("ChatGPT Desktop Access polling housekeeping failed", exc_info=True)
 			self._lastInspectionError = "polling housekeeping failed"
 		finally:
+			try:
+				self._playFallbackWorkingClick(time.monotonic())
+			except Exception:
+				log.debugWarning("ChatGPT Desktop Access could not play the Working sound", exc_info=True)
 			if self._timer is pollTimer and pollTimer is not None:
 				delay = pollDelay(self._active, _settings()["idlePollMs"])
 				self._timer = wx.CallLater(delay, self._poll)
@@ -6699,6 +6713,8 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 		if not busy:
 			self._submittedTurnUnconfirmedAt = 0.0
 		self._lastStateReason = reason
+		self._busySince = time.monotonic() if busy else 0.0
+		self._fallbackWorkingClickAt = 0.0
 		if busy:
 			self._busyTimeout = wx.CallLater(_settings()["maximumBusyMinutes"] * 60000, self._expireBusyState)
 		elif self._busyTimeout is not None:
@@ -6708,6 +6724,31 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 			"ChatGPT Desktop Access background state: %s (%s)",
 			"active" if busy else "idle", reason,
 		)
+
+	def _playFallbackWorkingClick(self, now):
+		"""Play the Working sound for a turn that shows no native task timer.
+
+		ChatGPT shows "Working for 12s" for some turns, which drives the Working
+		sound, but only "Running command" and a Stop button while it runs a
+		command. Those turns play the Working sound here, only while the Stop
+		button is visible, so it ends with the turn.
+		"""
+		if (
+			not self._busy or not self._stopControlVisible or self._paused
+			or self._nativeTimerSeconds is not None or self._pendingResponseCompletionAt
+		):
+			return
+		conf = _settings()
+		if now - self._busySince < conf["workingClickStartDelayMs"] / 1000.0:
+			return
+		mode = conf[CATEGORY_OUTPUT_CONFIG["working"]]
+		actions = categoryOutputActions(mode, conf["speech"], conf["braille"], conf["soundWhenSpeechUnavailable"])
+		sinceClick = now - self._fallbackWorkingClickAt if self._fallbackWorkingClickAt else float("inf")
+		if shouldPlayContinuousWorkingClick(
+			True, conf["continuousWorkingClicks"], conf["progressSoundStyle"], actions["sound"],
+			sinceClick, conf["workingClickIntervalMs"] / 1000.0,
+		) and _playProgressSound("working", _("Working"), conf["progressSoundStyle"], conf["clickVolume"]):
+			self._fallbackWorkingClickAt = now
 
 	def _expireBusyState(self):
 		self._busyTimeout = None
